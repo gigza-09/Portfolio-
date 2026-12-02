@@ -12,8 +12,8 @@
   <link rel="icon" type="image/png" sizes="512x512" href="assets/favicon/favicon-512.png?v=7" />
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png?v=7" />
   <link href="https://fonts.googleapis.com/css2?family=Carattere&family=Geist:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css?v=81" />
-  <link rel="stylesheet" href="css/bloopy.css" />
+  <link rel="stylesheet" href="css/styles.css?v=82" />
+  <link rel="stylesheet" href="css/bloopy.css?v=197" />
 </head>
 <body class="bl-page">
 
@@ -26,7 +26,6 @@
       </a>
       <nav class="nav__links" aria-label="Primary">
         <a href="index.html#work" class="nav__link is-active">Work</a>
-        <a href="index.html#showcase" class="nav__link">Showcase</a>
         <a href="index.html#about" class="nav__link">About</a>
         <a href="https://drive.google.com/file/d/1J0Ts67zoITBpbDokfezfUWw4VvKQqxT0/view?usp=sharing" class="nav__link nav__link--strong" target="_blank" rel="noopener">Resume</a>
       </nav>
@@ -54,13 +53,12 @@
         <ol>
           <li><a href="#overview">Overview</a></li>
           <li><a href="#problem">Problem</a></li>
-          <li><a href="#research">Research</a></li>
-          <li><a href="#insights">Insights</a></li>
-          <li><a href="#ideation">Ideation</a></li>
-          <li><a href="#intervention">Intervention</a></li>
+          <li><a href="#research">Research &amp; discovery</a></li>
+                    <li><a href="#intervention">Intervention design</a></li>
+          <li><a href="#concept">Concept model</a></li>
           <li><a href="#journey">User journey</a></li>
           <li><a href="#decisions">Key decisions</a></li>
-          <li><a href="#solution">Solution</a></li>
+          <li><a href="#solution">Solution flows</a></li>
           <li><a href="#impact">Impact</a></li>
         </ol>
       </nav>
@@ -68,16 +66,16 @@
       <div class="bl-content">
 
         <!-- ========== 01 OVERVIEW ========== -->
-        <section id="overview" class="bl-section">
+        <section id="overview" class="bl-section bl-overview--flat">
           <ul class="bl-tags" aria-label="Project tags">
             <li>Mobile App</li><li>Behavioral Design</li><li>B2C</li>
           </ul>
-          <h1 class="bl-title">Bloopy <em>— exploring life beyond work</em></h1>
+          <h1 class="bl-title bl-visually-hidden">Bloopy <em>— exploring life beyond work</em></h1>
 
           <div class="bl-split">
             <div class="bl-card bl-card--lav">
               <h2 class="bl-card__h">What is Bloopy?</h2>
-              <p>Bloopy is a gamified solution that aims to <strong>help working professionals create a boundary between work and personal time</strong>, engage intentionally in activities they enjoy, and grow connection through shared experiences.</p>
+              <p>Bloopy is a gamified solution aims to <strong>help working professionals create a boundary between work and personal time</strong>, engage intentionally in activities they enjoy, and grow connection through shared experiences.</p>
             </div>
             <div class="bl-card bl-card--soft">
               <h2 class="bl-card__h">Objective</h2>
@@ -90,18 +88,18 @@
             <div><dt>Role</dt><dd>Product Designer</dd></div>
             <div><dt>Timeline</dt><dd>3 Months</dd></div>
             <div><dt>Team</dt><dd>Solo Project</dd></div>
-            <div><dt>Skills</dt><dd>Behavioral Design<br />User Research<br />Product Design</dd></div>
+            <div><dt>Skills</dt><dd>Behavioral Design<br />User Research<br />Gamification Design</dd></div>
           </dl>
 
           <div class="bl-recall reveal">
             <div class="bl-recall__q">
-              <img src="assets/case-studies/bloopy/mascot.png" alt="" width="85" height="85" />
+              <span class="bl-recall__face" aria-hidden="true"><img src="assets/case-studies/bloopy/mascot-recall.svg" alt="" width="110" height="110" /></span>
               <div>
                 <p class="bl-recall__kicker">Can you recall?</p>
                 <p class="bl-recall__text">When was the last time you switched off from work and did something you enjoy?</p>
               </div>
             </div>
-            <div class="bl-phones bl-phones--fan">
+            <div class="bl-phones bl-phones--stack">
               <img src="assets/case-studies/bloopy/screen-activities.png" alt="Bloopy screen asking 'What would you like to experience today?' with six activity tiles" width="164" height="354" loading="lazy" />
               <img src="assets/case-studies/bloopy/screen-sensory.png" alt="A sensory prompt: close your eyes, find the coldest nearby object and hold it for 10 seconds" width="164" height="354" loading="lazy" />
               <img src="assets/case-studies/bloopy/screen-archetype.png" alt="'Added to the collection' screen revealing The Archivist archetype card" width="173" height="373" loading="lazy" />
@@ -110,132 +108,127 @@
         </section>
 
         <!-- ========== 02 PROBLEM ========== -->
-        <section id="problem" class="bl-section reveal">
-          <p class="bl-kicker"><span>02</span> The Problem</p>
+        <section id="problem" class="bl-section bl-problem--flat reveal">
+          <h2 class="bl-sec-h">The Problem</h2>
           <div class="bl-split bl-split--wide">
-            <div class="bl-card bl-card--sky">
-              <h2 class="bl-h2">When work ends, but the work mode doesn’t.</h2>
+            <div class="bl-card bl-card--cream">
+              <h3 class="bl-card__h">When work ends, but the work mode doesn’t.</h3>
               <p>Thousands of working professionals come home with nothing but distress, burnout and fatigue. In search of rest, they reach for the nearest thing — a phone, a drink, an extra hour in bed, mimicking recovery but barely helping. In the long term leading to chronic exhaustion and quiet resignation.</p>
             </div>
             <div class="bl-card bl-card--soft bl-stat">
-              <p class="bl-stat__num">59%</p>
-              <p class="bl-stat__label">of Indian employees reported burnout symptoms in a survey by McKinsey Health Institute</p>
-              <p class="bl-stat__note">Existing wellness solutions fail to bridge the gap between awareness and action.</p>
+              <p class="bl-stat__lead"><span class="bl-stat__num">59%</span> of Indian employees</p>
+              <p>reported burnout symptoms in survey done by McKinsey Health Institute</p>
+              <p>Existing wellness solutions fail to bridge the gap between awareness and action.</p>
             </div>
           </div>
-          <h3 class="bl-h3">Causes</h3>
-          <ul class="bl-chips">
-            <li>Long working hours</li><li>Loneliness</li><li>Lack of recognition</li><li>Job insecurity</li><li>Poor management</li><li>Inability to disconnect</li><li>Unclear roles</li><li>Toxic workplace culture</li><li>Digital overload</li><li>Stigma around help-seeking</li><li>Work-life imbalance for women</li>
-          </ul>
         </section>
 
         <!-- ========== 03 RESEARCH ========== -->
-        <section id="research" class="bl-section">
-          <p class="bl-kicker reveal"><span>03</span> Research</p>
-          <h2 class="bl-h2 reveal"><em>Secondary</em> research</h2>
+        <section id="research" class="bl-section bl-research--flat">
+          <div class="reveal">
+            <h2 class="bl-sec-h">Research &amp; Discovery</h2>
+            <p class="bl-rd__intro">To understand how work-induced exhaustion affects personal time, I explored how professionals experience stress, recognise exhaustion and recover.</p>
+          </div>
 
-          <div class="bl-stress reveal">
+          <div class="bl-rd reveal">
+            <article class="bl-rd__card">
+              <div class="bl-rd__top bl-rd__top--img">
+                <img src="assets/case-studies/bloopy/research-secondary-light.png" alt="Collage of research papers and books on cognitive overload, nature restoration and burnout" width="376" height="187" loading="lazy" />
+              </div>
+              <div class="bl-rd__body">
+                <h3>Secondary Research</h3>
+                <p>Understanding the psychology of stress, attention and recovery.</p>
+              </div>
+            </article>
+            <article class="bl-rd__card">
+              <div class="bl-rd__top bl-rd__top--text">
+                <p class="bl-rd__kicker">To understand -</p>
+                <ul>
+                  <li>The lifestyle of the user.</li>
+                  <li>Their existing ways for recovery</li>
+                  <li>Motivation, Beliefs and Personal Experiences</li>
+                  <li>Daily user states and their influencers</li>
+                </ul>
+              </div>
+              <div class="bl-rd__body">
+                <h3>Primary Research</h3>
+                <p>Exploring lived experiences and everyday behaviours of <strong>9 users.</strong></p>
+              </div>
+            </article>
+            <article class="bl-rd__card">
+              <div class="bl-rd__top bl-rd__top--img">
+                <img class="bl-rd__board" src="assets/case-studies/bloopy/research-affinity-light.png" alt="Affinity map of interview notes on colour-coded sticky notes" width="352" height="181" loading="lazy" />
+              </div>
+              <div class="bl-rd__body">
+                <h3>Affinity Mapping</h3>
+                <p>Identifying recurring patterns and behavioural contradictions.</p>
+              </div>
+            </article>
+          </div>
+
+          <h2 class="bl-sec-h bl-rd__gap reveal">What I discovered</h2>
+          <div class="bl-discover reveal">
             <div>
-              <h3 class="bl-h3 bl-h3--flush">When does stress occur?</h3>
-              <p>When attentional processing <strong>demand exceeds</strong> attentional processing <strong>capacity</strong> for a longer time.</p>
-              <ul class="bl-list">
-                <li><strong>Eustress</strong> (good stress)</li>
-                <li><strong>Distress</strong> (bad stress)</li>
-              </ul>
-              <p class="bl-muted">Good stress can turn into bad stress when pressure exceeds the optimal zone.</p>
+              <h3>How stress builds up during work</h3>
+              <p>Attention is limited by its processing capacity and needs restoration.<br />Stress can occur when <strong>demands exceed one’s capacity</strong> to cope.</p>
+              <p class="bl-discover__muted">Lack of restoration leads to decision paralysis, brain fog, and low effort habits.</p>
             </div>
-            <figure class="bl-figure">
+            <figure>
               <img src="assets/case-studies/bloopy/stress-diagram.png" alt="Diagram: a person working at a desk; when attentional processing demand rises above capacity, the zone between them is stress" width="596" height="299" loading="lazy" />
             </figure>
           </div>
 
-          <div class="bl-split reveal">
-            <div class="bl-card bl-card--soft">
-              <p>Directed attention, needed to focus on one task and ignore distractions, is finite and needs restoration.</p>
-              <p><strong>Lack of restoration leads to decision paralysis, brain fog, and low-effort habits.</strong></p>
+          <p class="bl-rd__pull reveal">People who need recovery are reluctant to it the most… Why?&nbsp; Difficulty in initiating effortful activities</p>
+
+          <h2 class="bl-sec-h bl-rd__gap reveal">Emerged behavioural patterns</h2>
+          <ul class="bl-patterns reveal">
+            <li><h3>Work becomes the default state</h3><p>Returning to work during unstructured personal time, even on weekends.</p></li>
+            <li><h3>Delayed recognition of exhaustion</h3><p>Continuing to work despite emerging signs of stress and recognising exhaustion retrospectively.</p></li>
+            <li><h3>Defaulting to low-effort distractions</h3><p>Automatically engaging with digital content despite recognising its limitations.</p></li>
+            <li><h3>Discrepancy between intended and actual leisure</h3><p>Repeatedly substituting desired activities with more accessible alternatives.</p></li>
+            <li><h3>Evaluating rest through productivity</h3><p>Questioning or justifying the value of unproductive time.</p></li>
+            <li><h3>Seeking connection but withdrawing under pressure</h3><p>Seeking social connection for relief but reducing engagement when overwhelmed.</p></li>
+            <li class="bl-patterns__wide"><h3>Recovery depends on contextual conditions</h3><p>Changing recovery activities according to workload, available time, energy and social circumstances.</p></li>
+          </ul>
+
+          <div class="bl-fl reveal">
+            <h3 class="bl-fl__title">Feedback loop</h3>
+            <div class="bl-fl__row">
+              <div class="bl-fl__loop">
+                <svg class="bl-fl__arrows" viewBox="0 0 420 290" aria-hidden="true">
+                  <defs>
+                    <marker id="fl-ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1.5 1.5 7.5 5 1.5 8.5" fill="none" stroke="#8f86ea" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+                  </defs>
+                  <path d="M196 26 C 242 0, 306 8, 320 54" fill="none" stroke="#b3acf3" stroke-width="1.6" stroke-linecap="round" marker-end="url(#fl-ah)"/>
+                  <path d="M325 150 C 325 206, 288 230, 226 232" fill="none" stroke="#b3acf3" stroke-width="1.6" stroke-linecap="round" marker-end="url(#fl-ah)"/>
+                  <path d="M74 176 C 46 154, 42 112, 58 86" fill="none" stroke="#b3acf3" stroke-width="1.6" stroke-linecap="round" marker-end="url(#fl-ah)"/>
+                </svg>
+                <div class="bl-fl__box bl-fl__box--cog"><b>Cognitive barriers</b><span>Person can’t decide how to relax.</span></div>
+                <div class="bl-fl__box bl-fl__box--emo"><b>Emotional barriers</b><span>Person doesn’t feel like they deserve to relax.</span></div>
+                <div class="bl-fl__box bl-fl__box--phy"><b>Physical barriers</b><span>Even if they try to relax, their body is too “wired” to actually rest.</span></div>
+              </div>
+
+              <div class="bl-fl__mid">
+                <div class="bl-fl__cons"><span>consequence</span><i aria-hidden="true"></i></div>
+              </div>
+
+              <div class="bl-fl__out">
+                <p class="bl-fl__passive">Passive Recovery / Distraction</p>
+                <ul>
+                  <li><span class="bl-fl__ic"><img src="assets/case-studies/bloopy/icon-doomscrolling.png" alt="" width="41" height="37" /></span>Doomscrolling</li>
+                  <li><span class="bl-fl__ic"><img src="assets/case-studies/bloopy/icon-substance.png" alt="" width="33" height="38" /></span>Substance consumption</li>
+                  <li><span class="bl-fl__ic"><img src="assets/case-studies/bloopy/icon-sleep.png" alt="" width="36" height="34" /></span>Excessive sleep</li>
+                </ul>
+                <p class="bl-fl__mimic"><span aria-hidden="true">↑</span>Mimicking recovery</p>
+              </div>
             </div>
-            <div class="bl-card bl-card--lav">
-              <p>When directed attention goes over its capacity, the prefrontal cortex becomes ineffective, leading to <strong>loss of willpower</strong>.</p>
+            <div class="bl-fl__foot">
+              <p class="bl-fl__key">Exhaustion leads to <em>unconscious coping</em> rather than intentional choices.</p>
             </div>
           </div>
 
-          <p class="bl-pull reveal">People who need recovery are reluctant to it the most… <em>Why? Loss of willpower.</em></p>
-
-
-          <h2 class="bl-h2 bl-gap reveal"><em>Primary</em> research</h2>
-          <div class="bl-primary reveal">
-            <div class="bl-primary__stats">
-              <p class="bl-big">9 <span>Interviews</span></p>
-              <ul>
-                <li><b>4</b> Working from office</li>
-                <li><b>1</b> Working from home</li>
-                <li><b>4</b> Hybrid</li>
-              </ul>
-              <p class="bl-muted"><em>Synthesized with affinity mapping</em></p>
-            </div>
-            <div class="bl-primary__dark">
-              <p class="bl-primary__kicker">To understand →</p>
-              <ul>
-                <li>The lifestyle of the user</li>
-                <li>Their existing ways for recovery</li>
-                <li>Motivation, beliefs and personal experiences</li>
-                <li>Daily user states and their influencers</li>
-              </ul>
-            </div>
-            <img class="bl-primary__paper" src="assets/case-studies/bloopy/questionnaire.png" alt="Interview questionnaire with 21 questions about the participant's workday and evenings" width="408" height="439" loading="lazy" />
-          </div>
-
-          <h3 class="bl-h3 reveal">Research Findings</h3>
-          <div class="bl-findings reveal">
-            <div class="bl-findings__grid">
-              <p><strong>Work spillover:</strong> Stress carries into personal time, driving unhealthy coping habits.</p>
-              <p><strong>Identity conflict:</strong> Exhaustion creates a gap between aspirational self and reality.</p>
-              <p><strong>Productivity-based self-worth:</strong> Rest triggers guilt, self-doubt, and validation-seeking.</p>
-              <p><strong>Low trust in change:</strong> Overwork reduces confidence in following through with new solutions.</p>
-              <p class="bl-findings__key">Exhaustion leads to unconscious coping rather than intentional choices.</p>
-            </div>
-            <figure class="bl-affinity">
-              <img src="assets/case-studies/bloopy/affinity-map.png" alt="Affinity map of interview notes" width="305" height="219" loading="lazy" />
-              <figcaption>The focus was on <strong>recovery after work</strong>, where a huge pattern emerged.</figcaption>
-            </figure>
-          </div>
-        </section>
-
-        <!-- ========== 04 INSIGHTS ========== -->
-        <section id="insights" class="bl-section">
-          <p class="bl-kicker reveal"><span>04</span> Insights</p>
-          <h2 class="bl-h2 reveal">The feedback loop</h2>
-          <div class="bl-card bl-card--soft bl-loop reveal">
-            <svg class="bl-loop__svg" viewBox="0 0 420 330" role="img" aria-labelledby="loop-t">
-              <title id="loop-t">Cognitive, emotional and physical failure feed into each other in a loop</title>
-              <defs>
-                <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#6a5ff0"/></marker>
-              </defs>
-              <path d="M222 52 C 300 52, 340 80, 344 118" fill="none" stroke="#6a5ff0" stroke-width="1.6" marker-end="url(#ah)" />
-              <path d="M330 210 C 320 262, 270 280, 222 282" fill="none" stroke="#6a5ff0" stroke-width="1.6" marker-end="url(#ah)" />
-              <path d="M70 226 C 50 180, 55 130, 70 104" fill="none" stroke="#6a5ff0" stroke-width="1.6" marker-end="url(#ah)" />
-              <foreignObject x="10" y="20" width="210" height="84"><div class="bl-node"><b>Cognitive Failure</b>Person can’t decide how to relax.</div></foreignObject>
-              <foreignObject x="210" y="122" width="200" height="90"><div class="bl-node"><b>Emotional Failure</b>Person doesn’t feel like they deserve to relax.</div></foreignObject>
-              <foreignObject x="20" y="228" width="200" height="96"><div class="bl-node"><b>Physical Failure</b>Even if they try to relax, their body is too “wired” to actually rest.</div></foreignObject>
-            </svg>
-            <div class="bl-loop__arrow" aria-hidden="true"><span>consequence</span>→</div>
-            <div class="bl-loop__out">
-              <p class="bl-loop__title">Passive Recovery / Distraction</p>
-              <ul>
-                <li><img src="assets/case-studies/bloopy/icon-doomscrolling.png" alt="" width="41" height="37" />Doomscrolling</li>
-                <li><img src="assets/case-studies/bloopy/icon-substance.png" alt="" width="33" height="38" />Substance consumption</li>
-                <li><img src="assets/case-studies/bloopy/icon-sleep.png" alt="" width="36" height="34" />Excessive sleep</li>
-              </ul>
-              <p class="bl-muted">↑ Mimicking recovery</p>
-            </div>
-            <p class="bl-loop__caption">When these three failures happen at once, they create a feedback loop.</p>
-          </div>
-
-          <blockquote class="bl-hmw reveal">
-            <span>How might we</span> help working professionals break the loop of passive recovery and reconnect with themselves?
-          </blockquote>
-
-          <h3 class="bl-h3 reveal">Who did I design for</h3>
+          <p class="bl-rd__hmw reveal">How might we help working professionals break the loop of passive recovery and reconnect with themselves?</p>
+                  <h3 class="bl-h3 reveal">Who did I design for</h3>
           <div class="bl-personas reveal">
             <article class="bl-persona">
               <p class="bl-persona__type">The Unmotivated Professional</p>
@@ -256,31 +249,12 @@
           </div>
         </section>
 
-        <!-- ========== 05 IDEATION ========== -->
-        <section id="ideation" class="bl-section">
-          <p class="bl-kicker reveal"><span>05</span> Ideation</p>
-          <h2 class="bl-h2 reveal">Design values</h2>
-          <ul class="bl-values reveal">
-            <li class="v1">Recovery without shame</li>
-            <li class="v2">Intent of self-compassion</li>
-            <li class="v3">Well-being over productivity</li>
-          </ul>
-
-          <h3 class="bl-h3 reveal">How might we…</h3>
-          <ol class="bl-hmw-list reveal">
-            <li>intervene in the transition moment, giving a psychological cue to exit?</li>
-            <li>nudge people who are reluctant to recover (facing the recovery paradox)?</li>
-            <li>design an intervention that is as low effort to start as scrolling and similar activities?</li>
-            <li>make the user feel it’s okay to rest and be themselves?</li>
-            <li>reintroduce a user to their personal interests and identity beyond work?</li>
-          </ol>
-        </section>
 
         <!-- ========== 06 INTERVENTION ========== -->
         <section id="intervention" class="bl-section">
-          <p class="bl-kicker reveal"><span>06</span> Intervention</p>
-          <h2 class="bl-h2 reveal">Intervention framework</h2>
-          <p class="bl-lead reveal">The basic framework of the intervention, based on research synthesis.</p>
+          <h2 class="bl-h2 reveal">How did I design</h2>
+          <h3 class="bl-h3 bl-h3--sub reveal">Intervention framework</h3>
+          <p class="bl-lead reveal">The framework for the intervention derived from research synthesis.</p>
           <ol class="bl-bridge reveal" aria-label="From work identity to personal identity">
             <li class="bl-bridge__end bl-bridge__end--work">Work Identity</li>
             <li>Psychological Detachment</li>
@@ -290,14 +264,14 @@
           </ol>
 
           <h2 class="bl-h2 bl-gap reveal">Intervention design</h2>
+          <p class="bl-lead bl-lead--line reveal">This intervention follows Susan Michie’s Behaviour Change Intervention Design Process.</p>
           <div class="bl-process reveal">
             <div>
-              <p class="bl-lead">This intervention follows Susan Michie’s Behaviour Change Intervention Design Process.</p>
               <p class="bl-h4">The process followed:</p>
               <ol class="bl-steps">
-                <li>Mapping out targeted behaviours with COM-B</li>
+                <li>Mapping out targeted behaviours with COM - B</li>
                 <li>Mapping different functions and techniques</li>
-                <li>Deriving the ideas around these functions</li>
+                <li>Deriving the ideas around these function</li>
                 <li>APEASE criteria for validation</li>
               </ol>
             </div>
@@ -314,12 +288,13 @@
                 <tr>
                   <td><ul><li>Able to cross the threshold of work identity to personal identity</li><li>Personal identity activity without interference</li><li>Initiating any recovery behaviour</li></ul></td>
                   <td><ul><li>Goal setting</li><li>Action planning</li><li>Social support (emotional)</li><li>Self-monitoring of behaviour</li><li>Review behaviour goals</li><li>Feedback on behaviour</li><li>Prompting</li><li>Identity associated with the changed behaviour</li></ul></td>
-                  <td><ul><li>Daily goals for individuals and groups</li><li>Weekly resets for the goals</li><li>Social presence when in personal identity zone</li><li>Daily check-ins (tick mark after the recovery)</li><li>Weekend reviews, decreasing mobile screen time</li><li>Haptics for the psychological detachment task</li><li>Individual scores within group</li><li>Nudging when the work is done</li><li>Choosing personal values &amp; activities</li></ul></td>
+                  <td><ul><li>Daily goals for individuals and groups</li><li>Social presence when in personal identity zone</li><li>Daily check-ins (tick mark after the recovery)</li><li>Weekend reviews, decreasing mobile screen time</li><li>Haptics for the psychological detachment task</li><li>Individual scores within group</li><li>Nudging when the work is done</li><li>Choosing personal values &amp; activities</li><li>Weekly resets for the goals</li></ul></td>
                 </tr>
               </tbody>
             </table>
           </div>
 
+          <div id="concept" class="bl-anchor">
           <h2 class="bl-h2 bl-gap reveal">Concept model</h2>
           <div class="bl-card bl-card--soft bl-concept reveal">
             <svg viewBox="390 120 1240 510" role="img" aria-labelledby="cm-t cm-d">
@@ -358,14 +333,14 @@
                 <rect x="661" y="399" width="133" height="46" rx="8" class="n-ind"/><text x="727" y="427" class="t s">Motivation absent</text>
                 <rect x="750" y="270" width="122" height="96" rx="8" class="n-key"/><text x="811" y="300" class="t s w">Psychological</text><text x="811" y="316" class="t s w">detachment with</text><text x="811" y="332" class="t s w">gestural</text><text x="811" y="348" class="t s w">interaction</text>
                 <rect x="898" y="287" width="125" height="62" rx="8" class="n-key"/><text x="960" y="314" class="t s w">Intent</text><text x="960" y="330" class="t s w">reinforcement</text>
-                <rect x="925" y="206" width="179" height="51" rx="8" class="n-ind"/><text x="1014" y="236" class="t s">Personal task experience</text>
-                <rect x="925" y="392" width="183" height="51" rx="8" class="n-ind"/><text x="1016" y="422" class="t s">Autotelic task experience</text>
+                <rect x="925" y="206" width="179" height="51" rx="8" class="n-key"/><text x="1014" y="236" class="t s w">Personal task experience</text>
+                <rect x="925" y="392" width="183" height="51" rx="8" class="n-key"/><text x="1016" y="422" class="t s w">Autotelic task experience</text>
                 <rect x="1117" y="142" width="181" height="70" rx="8" class="n-ind2"/><text x="1207" y="172" class="t s">User adds their own tasks</text><text x="1207" y="190" class="t s">Streaks get created</text>
                 <rect x="1117" y="431" width="219" height="73" rx="8" class="n-ind2"/><text x="1226" y="462" class="t s">Gets autotelic activity prompts</text><text x="1226" y="480" class="t s">No streaks / points / time</text>
                 <rect x="1272" y="225" width="178" height="77" rx="8" class="n-ind2"/><text x="1361" y="252" class="t s">Journey moves with</text><text x="1361" y="268" class="t s">streaks, archetype</text><text x="1361" y="284" class="t s">reveal and incentives</text>
                 <rect x="1274" y="338" width="178" height="77" rx="8" class="n-ind2"/><text x="1363" y="364" class="t s">Journey moves with</text><text x="1363" y="380" class="t s">archetype reveal, partial</text><text x="1363" y="396" class="t s">incentives, no streaks</text>
                 <rect x="1449" y="415" width="162" height="58" rx="8" class="n-end"/><text x="1530" y="449" class="t s w">Journey continues</text>
-                <rect x="764" y="539" width="193" height="73" rx="8" class="n-soc"/><text x="860" y="570" class="t s">Collective visualisation</text><text x="860" y="588" class="t s">of group participants</text>
+                <rect x="764" y="539" width="193" height="73" rx="8" class="n-key"/><text x="860" y="570" class="t s w">Collective visualisation</text><text x="860" y="588" class="t s w">of group participants</text>
                 <rect x="1006" y="539" width="160" height="73" rx="8" class="n-soc"/><text x="1086" y="580" class="t s">Group incentives</text>
                 <rect x="1200" y="539" width="161" height="73" rx="8" class="n-soc"/><text x="1280" y="580" class="t s">Shared experience</text>
               </g>
@@ -376,74 +351,47 @@
               <li><i class="n-soc"></i>Social path</li>
             </ul>
           </div>
+          </div>
         </section>
 
         <!-- ========== 07 USER JOURNEY ========== -->
         <section id="journey" class="bl-section">
-          <p class="bl-kicker reveal"><span>07</span> User journey</p>
-          <h2 class="bl-h2 reveal">From work mode <em>to personal fulfilment</em></h2>
-          <p class="bl-lead reveal">One flexible journey for every energy level.</p>
-          <div class="bl-jy reveal">
-            <svg class="bl-jy__defs" width="0" height="0" aria-hidden="true" focusable="false">
-              <filter id="jy-rough"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4" /><feDisplacementMap in="SourceGraphic" scale="3.2" /></filter>
-            </svg>
-            <ol class="bl-jy__stages">
-              <li class="bl-jy__stage">
-                <img src="assets/case-studies/bloopy/journey/workday.png" alt="A tired young worker resting his cheek on his hand at his laptop" width="640" height="429" loading="lazy" />
-                <h3 class="bl-jy__label">Workday ends</h3>
-                <p>Drained, needs a reset.</p>
-              </li>
-              <li class="bl-jy__stage">
-                <img src="assets/case-studies/bloopy/journey/detach.png" alt="A hand swiping the Bloopy mascot across a phone to close the work window" width="609" height="640" loading="lazy" />
-                <h3 class="bl-jy__label">Detach</h3>
-                <p>Swipe to close work.</p>
-              </li>
-              <li class="bl-jy__stage">
-                <img src="assets/case-studies/bloopy/journey/checkin.png" alt="The Bloopy mascot with a speech bubble of three mood faces" width="603" height="640" loading="lazy" />
-                <h3 class="bl-jy__label">Check in</h3>
-                <p>A quick mood check.</p>
-              </li>
-              <li class="bl-jy__branch">
-                <div class="bl-jy__path bl-jy__path--low">
-                  <img src="assets/case-studies/bloopy/journey/autotelic.png" alt="The Bloopy mascot enjoying music with headphones" width="640" height="450" loading="lazy" />
-                  <div><span class="bl-jy__tag">Low motivation</span><h3>Autotelic experience</h3><p>The experience is the reward.</p></div>
-                </div>
-                <div class="bl-jy__path bl-jy__path--high">
-                  <img src="assets/case-studies/bloopy/journey/streak.png" alt="The Bloopy mascot in a beret painting a flower on an easel" width="640" height="486" loading="lazy" />
-                  <div><span class="bl-jy__tag">High motivation</span><h3>Timed streak journey</h3><p>Your own interest, lightly structured.</p></div>
-                </div>
-              </li>
-              <li class="bl-jy__stage bl-jy__stage--end">
-                <div class="bl-jy__pair">
-                  <img src="assets/case-studies/bloopy/journey/connect.png" alt="Three friends sitting together with the Bloopy mascot" width="640" height="445" loading="lazy" />
-                  <img src="assets/case-studies/bloopy/journey/rest.png" alt="The Bloopy mascot sleeping in a hammock, phone face down below" width="640" height="553" loading="lazy" />
-                </div>
-                <h3 class="bl-jy__label">Connect</h3>
-                <p>Be with your group, or rest.</p>
-              </li>
-            </ol>
-            <ol class="bl-jy__phases" aria-label="Journey phases">
-              <li>Work to personal</li><li>Detach</li><li>Choose a path</li><li class="is-recover">Recover (your way)</li><li class="is-connect">Connect or rest</li>
-            </ol>
-          </div>
+          <h2 class="bl-h2 reveal">User journey</h2>
+          <figure class="bl-jy-img reveal">
+            <div class="bl-jy-art">
+              <img src="assets/case-studies/bloopy/journey/user-journey-art-v2.jpg" alt="" width="1928" height="495" loading="lazy" />
+              <!-- labels are live text (Geist) placed over the illustration -->
+              <div class="bl-jy-stg" style="left:9.36%"><b>End of Workday</b><span>Feeling mentally drained</span></div>
+              <div class="bl-jy-stg" style="left:25.54%"><b>Detach from Work</b><span>A swipe-to-close<br />gesture to disconnect</span></div>
+              <div class="bl-jy-card" style="top:8.9%"><i class="is-low">Low Motivation</i><b>Autotelic Experience</b><span>Low-effort, enjoyable<br />activities</span></div>
+              <div class="bl-jy-card" style="top:55.4%"><i class="is-high">High Motivation</i><b>Timed Streak Journey</b><span>Pursue a personal interest<br />with structure</span></div>
+              <div class="bl-jy-stg" style="left:80.47%"><b>Connect with Others</b><span>Join group activities<br />or take a restful break</span></div>
+            </div>
+          </figure>
+          <ol class="bl-jy-phases reveal" aria-label="Journey phases">
+            <li>Work to Personal Time</li>
+            <li>Detach</li>
+            <li>Choose a Path</li>
+            <li>Recover (Your Way)</li>
+            <li>Connect or Rest</li>
+          </ol>
         </section>
 
         <!-- ========== 08 KEY DECISIONS ========== -->
         <section id="decisions" class="bl-section">
-          <p class="bl-kicker reveal"><span>08</span> Key design decisions</p>
+          <h2 class="bl-h2 reveal">Key design decisions</h2>
 
           <article class="bl-decision reveal">
             <header class="bl-decision__head bl-decision__head--lav">
               <span class="bl-decision__num">01</span>
               <div>
                 <h2 class="bl-decision__title">Psychological Detachment</h2>
-                <p class="bl-decision__from">From an abstract loop <span>→</span> to a familiar gesture</p>
               </div>
             </header>
-            <p class="bl-decision__body">Replaced the infinity-loop interaction with a swipe-to-close gesture, mimicking the real-life action of closing a window to create a clear sense of switching off from work.</p>
+            <p class="bl-decision__body">Replicates a <strong>familiar real-life interaction</strong>, closing a window, to switch off from work.</p>
             <div class="bl-phones bl-phones--compare">
-              <figure class="bl-iter" tabindex="0"><img src="assets/case-studies/bloopy/kd-infinity-loop.png" alt="Earlier version: trace a glowing dot along an infinity loop" width="243" height="501" loading="lazy" /><figcaption class="is-before">Before · infinity loop</figcaption><p class="bl-iter__tip"><b>Before</b>Trace a glowing dot along an infinity loop. An abstract interaction to switch off from work.</p></figure>
-              <figure class="bl-iter" tabindex="0"><img src="assets/case-studies/bloopy/kd-swipe-to-close.png" alt="Final version: swipe across to close the work window, 'Stepping into your personal space'" width="243" height="501" loading="lazy" /><figcaption class="is-after">After · swipe to close</figcaption><p class="bl-iter__tip"><b>After</b>Swipe to close, like closing a window. A familiar gesture that gives a clear sense of switching off from work.</p></figure>
+              <figure class="bl-iter" tabindex="0"><img src="assets/case-studies/bloopy/kd-infinity-loop-hd.png" alt="Earlier version: trace a glowing dot along an infinity loop" width="640" height="1318" loading="lazy" /><figcaption class="is-before">Before · infinity loop</figcaption><p class="bl-iter__tip"><b>Before</b>Trace a glowing dot along an infinity loop. An abstract interaction to switch off from work.</p></figure>
+              <figure class="bl-iter" tabindex="0"><img src="assets/case-studies/bloopy/kd-swipe-to-close-hd.png" alt="Final version: swipe across to close the work window, 'Stepping into your personal space'" width="640" height="1318" loading="lazy" /><figcaption class="is-after">After · swipe to close</figcaption><p class="bl-iter__tip"><b>After</b>Swipe to close, like closing a window. A familiar gesture that gives a clear sense of switching off from work.</p></figure>
             </div>
           </article>
 
@@ -452,14 +400,14 @@
               <span class="bl-decision__num">02</span>
               <div>
                 <h2 class="bl-decision__title">Personal Recovery</h2>
-                <p class="bl-decision__from">From task completion <span>→</span> to intrinsic enjoyment</p>
               </div>
             </header>
-            <p class="bl-decision__body">Replaced ambiguous, effortful tasks with <strong>autotelic prompts</strong>, where the experience itself is rewarding, making recovery easier to initiate without pressure.</p>
-            <div class="bl-phones">
-              <figure class="bl-iter" tabindex="0"><img src="assets/case-studies/bloopy/kd-sketch-prompt.png" alt="'Your canvas is waiting… Let's sketch for 5 mins!' with the Bloopy mascot" width="243" height="502" loading="lazy" /><p class="bl-iter__tip"><b>Before</b>An ambiguous task. “Let’s sketch for 5 mins!” still asked for effort and left the user unsure what to do.</p></figure>
-              <figure class="bl-iter" tabindex="0"><img src="assets/case-studies/bloopy/kd-sensory-prompt.png" alt="Sensory prompt: close your eyes and hold the coldest nearby object for 10 seconds" width="243" height="502" loading="lazy" /><p class="bl-iter__tip"><b>After</b>Autotelic prompts, where the experience itself is the reward.</p></figure>
-              <figure class="bl-iter" tabindex="0"><img src="assets/case-studies/bloopy/kd-timer.png" alt="Gentle timer for 'Get back to painting' with options to take a pause or finish" width="243" height="501" loading="lazy" /><p class="bl-iter__tip"><b>Gentle timer</b>Take a pause or finish anytime, so recovery starts without pressure.</p></figure>
+            <p class="bl-decision__body"><strong>Autotelic prompts</strong>, where experiencing the activity is a reward in itself.</p>
+            <p class="bl-decision__body bl-decision__body--next"><strong>Self-initiated tasks</strong>, where motivated users pursue their own interests with gentle streaks.</p>
+            <div class="bl-phones bl-phones--compare">
+              <figure class="bl-iter" tabindex="0"><img src="assets/case-studies/bloopy/kd-sketch-prompt-hd.png" alt="'Your canvas is waiting… Let's sketch for 5 mins!' with the Bloopy mascot" width="640" height="1318" loading="lazy" /><p class="bl-iter__tip"><b>Before</b>An ambiguous task. “Let’s sketch for 5 mins!” still asked for effort and left the user unsure what to do.</p></figure>
+              <figure class="bl-iter bl-iter--nudge" tabindex="0"><img src="assets/case-studies/bloopy/kd-sensory-prompt-hd.png" alt="Sensory prompt: close your eyes and hold the coldest nearby object for 10 seconds" width="640" height="1318" loading="lazy" /><p class="bl-iter__tip"><b>After</b>Autotelic prompts, where the experience itself is the reward.</p></figure>
+              <figure class="bl-iter bl-iter--noarrow" tabindex="0"><img src="assets/case-studies/bloopy/kd-timer-hd.png?v=3" alt="Gentle timer for 'Get back to painting' with options to take a pause or finish" width="640" height="1318" loading="lazy" /><p class="bl-iter__tip"><b>Gentle timer</b>Take a pause or finish anytime, so recovery starts without pressure.</p></figure>
             </div>
           </article>
 
@@ -468,29 +416,24 @@
               <span class="bl-decision__num">03</span>
               <div>
                 <h2 class="bl-decision__title">Social Connection</h2>
-                <p class="bl-decision__from">From codependency <span>→</span> to shared presence</p>
               </div>
             </header>
-            <p class="bl-decision__body">Iterated collective challenges with simple participation visualisations, encouraging connection without obligation, comparison, or pressure to stay active.</p>
+            <p class="bl-decision__body">Connection through <strong>co-regulation over co-dependency</strong>: being present together, without pressure.</p>
             <p class="bl-decision__note">Introduced a rest option for users who want to disconnect from screens, making rest as valid as participation.</p>
-            <div class="bl-phones">
-              <figure class="bl-iter" tabindex="0"><img src="assets/case-studies/bloopy/kd-growing-tree.png" alt="'Growing a tree — challenge completed' with a sunflower plant and each member's contribution" width="250" height="516" loading="lazy" /><p class="bl-iter__tip"><b>Before</b>The tree challenge added codependency instead of co-regulation: progress depended on everyone else.</p></figure>
-              <figure class="bl-iter" tabindex="0"><img src="assets/case-studies/bloopy/kd-group-participation.png" alt="Group journey screen with a participation ring for the group 'Delulu is Solulu' and recent activities" width="251" height="516" loading="lazy" /><p class="bl-iter__tip"><b>After · Shared presence</b>A simple participation ring: connection without obligation, comparison, or pressure to stay active.</p></figure>
+            <div class="bl-phones bl-phones--compare">
+              <figure class="bl-iter" tabindex="0"><img src="assets/case-studies/bloopy/kd-growing-tree-hd.png?v=3" alt="'Growing a tree — challenge completed' with a sunflower plant and each member's contribution" width="640" height="1318" loading="lazy" /><p class="bl-iter__tip"><b>Before</b>The tree challenge added codependency instead of co-regulation: progress depended on everyone else.</p></figure>
+              <figure class="bl-iter" tabindex="0"><img src="assets/case-studies/bloopy/kd-group-participation-hd.png" alt="Group journey screen with a participation ring for the group 'Delulu is Solulu' and recent activities" width="640" height="1318" loading="lazy" /><p class="bl-iter__tip"><b>After · Shared presence</b>A simple participation ring: connection without obligation, comparison, or pressure to stay active.</p></figure>
             </div>
           </article>
         </section>
 
         <!-- ========== 09 SOLUTION ========== -->
         <section id="solution" class="bl-section">
-          <p class="bl-kicker reveal"><span>09</span> The Solution</p>
-          <h2 class="bl-h2 reveal">Screen flows</h2>
-          <p class="bl-lead reveal">The app journey, flow by flow: from the moment work ends to recovering with your group.</p>
-          <article class="bl-flow reveal" id="flow-switching-off">
+          <article class="bl-flow bl-flow--first reveal" id="flow-switching-off">
             <div class="bl-flow__text">
-              <p class="bl-flow__num">Flow 01</p>
-              <h3 class="bl-flow__title">Switching off from work</h3>
-              <p class="bl-flow__intro">When the workday ends, Bloopy helps you mark the switch from work to you.</p>
-              <ol class="bl-flow__steps"><li data-t="0.0">Work is done. Bloopy gently nudges you to take time for yourself.</li><li data-t="2.6">A detachment ritual: trace the path to step out of work mode.</li><li data-t="5.2">Feeling tense? The path becomes more intricate, with haptics that move from a tense to a calm rhythm.</li><li data-t="10.4">Swipe to close the work window, like shutting a laptop.</li><li data-t="13.0">Work is done. A moment for you. Your phone now goes into recovery mode, blocking work apps and notifications.</li></ol>
+              <h2 class="bl-h2 bl-flow__sechead">Solution flows</h2>
+              <h3 class="bl-flow__title"><span class="bl-flow__n">01</span>Switching off from work</h3>
+              <p class="bl-flow__intro">When the workday ends, Bloopy nudges you into a short detachment ritual: a swipe-to-close gesture, like shutting the work window. As your swipes become consistent, haptic feedback kicks in, bringing all your senses together to focus, making your intention visible to you. Your phone then shifts into recovery mode, quieting work apps and notifications.</p>
             </div>
             <div class="bl-flow__media">
               <video muted loop playsinline preload="none" poster="assets/case-studies/bloopy/flows/flow-01-switching-off.jpg" width="960" height="1200" aria-label="Screen flow: Switching off from work">
@@ -498,12 +441,22 @@
               </video>
             </div>
           </article>
+          <div class="bl-flow-screens reveal" aria-label="Switching off from work: screen by screen">
+            <p class="bl-flow-screens__label">Flow</p>
+            <ol>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f1-01.jpg?v=2" alt="Switching off from work, screen 1" width="317" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f1-02.jpg?v=2" alt="Switching off from work, screen 2" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f1-03.jpg?v=2" alt="Switching off from work, screen 3" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f1-04.jpg?v=2" alt="Switching off from work, screen 4" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f1-05.jpg?v=2" alt="Switching off from work, screen 5" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f1-06.jpg?v=2" alt="Switching off from work, screen 6" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f1-07.jpg?v=2" alt="Switching off from work, screen 7" width="296" height="640" loading="lazy" /></li>
+            </ol>
+          </div>
           <article class="bl-flow bl-flow--flip reveal" id="flow-your-circle">
             <div class="bl-flow__text">
-              <p class="bl-flow__num">Flow 02</p>
-              <h3 class="bl-flow__title">Recovering together</h3>
-              <p class="bl-flow__intro">A home-screen widget shows who else in your circle is taking time for themselves.</p>
-              <ol class="bl-flow__steps"><li data-t="0.0">Back on the home screen, the ‘Your circle’ widget appears.</li><li data-t="2.6">Green dots show friends who are recovering right now. ‘Your circle is breathing.’</li></ol>
+              <h3 class="bl-flow__title"><span class="bl-flow__n">02</span>Recovering together</h3>
+              <p class="bl-flow__intro">Back on the home screen, a &lsquo;Your circle&rsquo; widget quietly shows which friends are taking time for themselves right now, a sense of company without any pressure to join in.</p>
             </div>
             <div class="bl-flow__media">
               <video muted loop playsinline preload="none" poster="assets/case-studies/bloopy/flows/flow-02-your-circle.jpg" width="960" height="1200" aria-label="Screen flow: Recovering together">
@@ -511,25 +464,45 @@
               </video>
             </div>
           </article>
+          <div class="bl-flow-screens reveal" aria-label="Recovering together: screen by screen">
+            <p class="bl-flow-screens__label">Flow</p>
+            <ol>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f2-01.jpg?v=2" alt="Recovering together, screen 1" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f2-02.jpg?v=2" alt="Recovering together, screen 2" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f2-03.jpg?v=2" alt="Recovering together, screen 3" width="317" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f2-04.jpg?v=2" alt="Recovering together, screen 4" width="317" height="640" loading="lazy" /></li>
+            </ol>
+          </div>
           <article class="bl-flow reveal" id="flow-find-your-spark">
             <div class="bl-flow__text">
-              <p class="bl-flow__num">Flow 03</p>
-              <h3 class="bl-flow__title">Find your spark</h3>
-              <p class="bl-flow__intro">For when you don’t know what you feel like doing: small, playful prompts that are enjoyable in themselves.</p>
-              <ol class="bl-flow__steps"><li data-t="0.0">‘Find My Spark’ is for when you want a little inspiration.</li><li data-t="2.6">Pick how you’d like to spend the moment: sense, explore, craft, observe, move or reflect.</li><li data-t="5.2">Scratch the card to reveal what’s waiting inside.</li><li data-t="10.4">A small sensory prompt: close your eyes, find the coldest object nearby.</li><li data-t="13.0">This moment is yours. Skip anything that doesn’t feel right.</li><li data-t="15.6">Did this time feel like yours? Bloopy learns from your answer.</li><li data-t="18.2">Keep a memory if you like: write, capture, record or doodle.</li><li data-t="20.8">The experience is added to your journey.</li><li data-t="23.4">Back home, ‘sense’ is ticked off.</li><li data-t="26.0" class="is-key"><strong>Autotelic experience prompts:</strong> the activity itself is the reward. There are no points, badges or scores to chase.</li></ol>
+              <p class="bl-flow__for">For the unmotivated user</p>
+              <h3 class="bl-flow__title"><span class="bl-flow__n">03</span>Autotelic task experience</h3>
+              <p class="bl-flow__intro">For when you don&rsquo;t know what you feel like doing: pick a mood (sense, explore, craft, observe, move or reflect), scratch a card and get a small, autotelic prompt. Skip anything that doesn&rsquo;t feel right, reflect on how it felt and keep a memory if you like. No points or scores, the experience is the reward.</p>
             </div>
             <div class="bl-flow__media">
-              <video muted loop playsinline preload="none" poster="assets/case-studies/bloopy/flows/flow-03-find-your-spark.jpg" width="960" height="1200" aria-label="Screen flow: Find your spark">
+              <video muted loop playsinline preload="none" poster="assets/case-studies/bloopy/flows/flow-03-find-your-spark.jpg" width="960" height="1200" aria-label="Screen flow: Autotelic task experience">
                 <source src="assets/case-studies/bloopy/flows/flow-03-find-your-spark.mp4" type="video/mp4" />
               </video>
             </div>
           </article>
+          <div class="bl-flow-screens reveal" aria-label="Autotelic task experience: screen by screen">
+            <p class="bl-flow-screens__label">Flow</p>
+            <ol>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f3-01.jpg?v=2" alt="Autotelic task experience, screen 1" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f3-02.jpg?v=2" alt="Autotelic task experience, screen 2" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f3-03.jpg?v=2" alt="Autotelic task experience, screen 3" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f3-04.jpg?v=2" alt="Autotelic task experience, screen 4" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f3-05.jpg?v=2" alt="Autotelic task experience, screen 5" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f3-06.jpg?v=2" alt="Autotelic task experience, screen 6" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f3-07.jpg?v=2" alt="Autotelic task experience, screen 7" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f3-08.jpg?v=2" alt="Autotelic task experience, screen 8" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f3-09.jpg?v=2" alt="Autotelic task experience, screen 9" width="296" height="640" loading="lazy" /></li>
+            </ol>
+          </div>
           <article class="bl-flow bl-flow--flip reveal" id="flow-not-today">
             <div class="bl-flow__text">
-              <p class="bl-flow__num">Flow 04</p>
-              <h3 class="bl-flow__title">Not today? That’s okay</h3>
-              <p class="bl-flow__intro">Choosing rest counts too. No guilt, no lost progress.</p>
-              <ol class="bl-flow__steps"><li data-t="0.0">Not in the mood? Choose to play later, or not today.</li><li data-t="2.6">Taking rest is also part of ‘me time’.</li><li data-t="5.2">Happy rest!</li></ol>
+              <h3 class="bl-flow__title"><span class="bl-flow__n">04</span>Not today? That’s okay</h3>
+              <p class="bl-flow__intro">Not in the mood? Choose to play later or not today. Rest counts as &lsquo;me time&rsquo; too, with no guilt and no lost progress.</p>
             </div>
             <div class="bl-flow__media">
               <video muted loop playsinline preload="none" poster="assets/case-studies/bloopy/flows/flow-04-not-today.jpg" width="960" height="1200" aria-label="Screen flow: Not today? That’s okay">
@@ -537,38 +510,76 @@
               </video>
             </div>
           </article>
+          <div class="bl-flow-screens reveal" aria-label="Not today? That&rsquo;s okay: screen by screen">
+            <p class="bl-flow-screens__label">Flow</p>
+            <ol>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f4-01.jpg?v=2" alt="Not today? That&rsquo;s okay, screen 1" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f4-02.jpg?v=2" alt="Not today? That&rsquo;s okay, screen 2" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f4-03.jpg?v=2" alt="Not today? That&rsquo;s okay, screen 3" width="296" height="640" loading="lazy" /></li>
+            </ol>
+          </div>
           <article class="bl-flow reveal" id="flow-archetype">
             <div class="bl-flow__text">
-              <p class="bl-flow__num">Flow 05</p>
-              <h3 class="bl-flow__title">Complete all six</h3>
-              <p class="bl-flow__intro">Each finished activity unlocks a piece of a puzzle that reveals who you are beyond work.</p>
-              <ol class="bl-flow__steps"><li data-t="0.0">All six done. One step complete: let’s reveal your insight.</li><li data-t="2.6">Each tile flips to reveal a piece of the picture…</li><li data-t="5.2">…until the whole illustration comes together.</li><li data-t="7.8">‘The Archivist’ joins your collection.</li><li data-t="10.4">Begin stage completed. Bloopy reflects on what it noticed about you.</li><li data-t="13.0">Your journey moves on to the next stage: Explore.</li></ol>
+              <h3 class="bl-flow__title"><span class="bl-flow__n">05</span>When the stage is completed</h3>
+              <p class="bl-flow__intro">Every finished activity flips a tile of a hidden picture. Complete all six to reveal your archetype, like &lsquo;The Archivist&rsquo;, see what Bloopy noticed about you and move on to the next stage of your journey.</p>
             </div>
             <div class="bl-flow__media">
-              <video muted loop playsinline preload="none" poster="assets/case-studies/bloopy/flows/flow-05-archetype.jpg" width="960" height="1200" aria-label="Screen flow: Complete all six">
+              <video muted loop playsinline preload="none" poster="assets/case-studies/bloopy/flows/flow-05-archetype.jpg" width="960" height="1200" aria-label="Screen flow: When the stage is completed">
                 <source src="assets/case-studies/bloopy/flows/flow-05-archetype.mp4" type="video/mp4" />
               </video>
             </div>
           </article>
+          <div class="bl-flow-screens reveal" aria-label="When the stage is completed: screen by screen">
+            <p class="bl-flow-screens__label">Flow</p>
+            <ol>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f5-01.jpg?v=2" alt="When the stage is completed, screen 1" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f5-02.jpg?v=2" alt="When the stage is completed, screen 2" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f5-03.jpg?v=2" alt="When the stage is completed, screen 3" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f5-04.jpg?v=2" alt="When the stage is completed, screen 4" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f5-05.jpg?v=2" alt="When the stage is completed, screen 5" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f5-06.jpg?v=2" alt="When the stage is completed, screen 6" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f5-07.jpg?v=2" alt="When the stage is completed, screen 7" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f5-08.jpg?v=2" alt="When the stage is completed, screen 8" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f5-09.jpg?v=2" alt="When the stage is completed, screen 9" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f5-10.jpg?v=2" alt="When the stage is completed, screen 10" width="296" height="640" loading="lazy" /></li>
+            </ol>
+          </div>
           <article class="bl-flow bl-flow--flip reveal" id="flow-own-activities">
             <div class="bl-flow__text">
-              <p class="bl-flow__num">Flow 06</p>
-              <h3 class="bl-flow__title">Know what you enjoy?</h3>
-              <p class="bl-flow__intro">Motivated users pick their own activities and build gentle streaks.</p>
-              <ol class="bl-flow__steps"><li data-t="0.0">What brings you here? Choose what feels closest.</li><li data-t="2.6">‘My Own Activities’: make time for the things you love.</li><li data-t="5.2">Great! You know what you enjoy.</li><li data-t="7.8">Choose an activity, like getting back to painting, and start a streak.</li><li data-t="10.4">Tap a card to log your day.</li><li data-t="13.0">A gentle timer, with no pressure to keep going.</li><li data-t="15.6">Done!</li><li data-t="18.2">A quick check-in on how it felt.</li><li data-t="20.8">Day 1 of your 6-day streak, complete.</li><li data-t="23.4">Finish the streak and the days flip to reveal a picture…</li><li data-t="26.0">‘The Painter’ joins your collection.</li><li data-t="28.6">Yayy! Streak completed. On to the next stage.</li></ol>
+              <p class="bl-flow__for">For the motivated user</p>
+              <h3 class="bl-flow__title"><span class="bl-flow__n">06</span>Personal task experience</h3>
+              <p class="bl-flow__intro">Motivated users pick their own activity, like getting back to painting, and build a gentle streak: log a day, use a timer and check in on how it felt. Completing the streak reveals a new collectible for their archetype.</p>
             </div>
             <div class="bl-flow__media">
-              <video muted loop playsinline preload="none" poster="assets/case-studies/bloopy/flows/flow-06-own-activities.jpg" width="960" height="1200" aria-label="Screen flow: Know what you enjoy?">
+              <video muted loop playsinline preload="none" poster="assets/case-studies/bloopy/flows/flow-06-own-activities.jpg" width="960" height="1200" aria-label="Screen flow: Personal task experience">
                 <source src="assets/case-studies/bloopy/flows/flow-06-own-activities.mp4" type="video/mp4" />
               </video>
             </div>
           </article>
+          <div class="bl-flow-screens reveal" aria-label="Personal task experience: screen by screen">
+            <p class="bl-flow-screens__label">Flow</p>
+            <ol>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f6-01.jpg?v=2" alt="Personal task experience, screen 1" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f6-02.jpg?v=2" alt="Personal task experience, screen 2" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f6-03.jpg?v=2" alt="Personal task experience, screen 3" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f6-04.jpg?v=2" alt="Personal task experience, screen 4" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f6-05.jpg?v=2" alt="Personal task experience, screen 5" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f6-06.jpg?v=2" alt="Personal task experience, screen 6" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f6-07.jpg?v=2" alt="Personal task experience, screen 7" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f6-08.jpg?v=2" alt="Personal task experience, screen 8" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f6-09.jpg?v=2" alt="Personal task experience, screen 9" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f6-10.jpg?v=2" alt="Personal task experience, screen 10" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f6-11.jpg?v=2" alt="Personal task experience, screen 11" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f6-12.jpg?v=2" alt="Personal task experience, screen 12" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f6-13.jpg?v=2" alt="Personal task experience, screen 13" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f6-14.jpg?v=2" alt="Personal task experience, screen 14" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f6-15.jpg?v=2" alt="Personal task experience, screen 15" width="296" height="640" loading="lazy" /></li>
+            </ol>
+          </div>
           <article class="bl-flow reveal" id="flow-journey">
             <div class="bl-flow__text">
-              <p class="bl-flow__num">Flow 07</p>
-              <h3 class="bl-flow__title">A journey of seasons</h3>
-              <p class="bl-flow__intro">No numbers or scores: progress moves through seasons, so experiences keep recurring.</p>
-              <ol class="bl-flow__steps"><li data-t="0.0">Your journey begins in Summer.</li><li data-t="2.6">Add memories along the way: words, photos, voice notes or doodles.</li><li data-t="5.2">Each stage you complete moves you forward.</li><li data-t="7.8">The path moves through Summer, Monsoon and Winter, with no streak counts or scores.</li></ol>
+              <h3 class="bl-flow__title"><span class="bl-flow__n">07</span>A journey of seasons</h3>
+              <p class="bl-flow__intro">Progress has no numbers or scores. As you complete stages, you move forward in your journey through the seasons, Summer, Monsoon and Winter, collecting memories along the way as words, photos, voice notes or doodles. The seasons keep the focus on experiencing where you are right now.</p>
             </div>
             <div class="bl-flow__media">
               <video muted loop playsinline preload="none" poster="assets/case-studies/bloopy/flows/flow-07-journey.jpg" width="960" height="1200" aria-label="Screen flow: A journey of seasons">
@@ -576,12 +587,19 @@
               </video>
             </div>
           </article>
+          <div class="bl-flow-screens reveal" aria-label="A journey of seasons: screen by screen">
+            <p class="bl-flow-screens__label">Flow</p>
+            <ol>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f7-01.jpg?v=2" alt="A journey of seasons, screen 1" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f7-02.jpg?v=2" alt="A journey of seasons, screen 2" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f7-03.jpg?v=2" alt="A journey of seasons, screen 3" width="296" height="640" loading="lazy" /></li>
+              <li><img src="assets/case-studies/bloopy/flows/screens/f7-04.jpg?v=2" alt="A journey of seasons, screen 4" width="296" height="640" loading="lazy" /></li>
+            </ol>
+          </div>
           <article class="bl-flow bl-flow--flip reveal" id="flow-together">
             <div class="bl-flow__text">
-              <p class="bl-flow__num">Flow 08</p>
-              <h3 class="bl-flow__title">Shared presence</h3>
-              <p class="bl-flow__intro">See your group’s participation, cheer each other on, or step away to rest.</p>
-              <ol class="bl-flow__steps"><li data-t="0.0">Your group sees everyone’s participation. Challenge friends, or simply rest.</li></ol>
+              <h3 class="bl-flow__title"><span class="bl-flow__n">08</span>Shared presence</h3>
+              <p class="bl-flow__intro">Your group sees everyone&rsquo;s participation at a glance. Challenge friends, cheer them on, or simply step away into rest mode.</p>
             </div>
             <div class="bl-flow__media">
               <video muted loop playsinline preload="none" poster="assets/case-studies/bloopy/flows/flow-08-together.jpg" width="960" height="1200" aria-label="Screen flow: Shared presence">
@@ -594,7 +612,6 @@
         <!-- ========== END ========== -->
         <!-- ========== 10 IMPACT ========== -->
         <section id="impact" class="bl-section">
-          <p class="bl-kicker reveal"><span>10</span> Impact</p>
           <h2 class="bl-h2 reveal">If Bloopy launched tomorrow, <em>success would look like…</em></h2>
           <p class="bl-lead reveal">Not time spent in the app, but evenings that feel like your own.</p>
           <ol class="bl-impact reveal">
@@ -614,8 +631,8 @@
         </section>
 
         <section class="bl-section bl-end reveal">
-          <img src="assets/case-studies/bloopy/mascot.png" alt="" width="85" height="85" />
-          <p class="bl-end__text">Thanks for reading! <em>Go switch off for a bit.</em></p>
+          <h2 class="bl-end__text">Dedicated to my working friends :)</h2>
+          <p class="bl-end__dedication">Thank you!</p>
           <div class="bl-end__links">
             <a href="index.html#work" class="bl-back">
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M13 8H3M7.5 3.5 3 8l4.5 4.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>

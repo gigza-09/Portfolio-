@@ -402,7 +402,7 @@ ul { list-style: none; }
 }
 
 /* ---------- About ---------- */
-.about { padding: 84px 0 70px; } /* 60px below the gallery + 84px (+ the 'Craftmaxxxing!' line's own spacing) = 150px, matching the gap above the gallery */
+.about { padding: 120px 0 70px; } /* space between the project cards and About */
 .about__grid {
   display: grid;
   grid-template-columns: minmax(0, 492px) minmax(0, 404px);
