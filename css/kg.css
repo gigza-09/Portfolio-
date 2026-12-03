@@ -184,14 +184,178 @@
 .kg-sources a { color: var(--bl-muted); text-underline-offset: 2px; }
 .kg-sources a:hover { color: var(--bl-ink); }
 
+/* ---------- Bloopy visual language: flat square cards, 14px / 1.5 body, SemiBold Geist headings ---------- */
+.kg-page .bl-card,
+.kg-page .bl-snapshot,
+.kg-problems li, .kg-persona, .kg-pains p, .kg-ia__col, .kg-next li, .kg-nda { border-radius: 0; }
+.kg-page .bl-snapshot { border: 0; background: #fafafa; padding: 26px 24px; column-gap: 58px; }
+.kg-page .bl-overview--flat .bl-split + .bl-snapshot { margin-top: 20px; } /* space between the overview cards and the snapshot */
+.kg-page .bl-snapshot dt { font: 600 14px/1.3 var(--sans); letter-spacing: -0.01em; color: #111; margin-bottom: 6px; }
+.kg-page .bl-snapshot dd { color: #111; font-size: 14px; line-height: 1.5; }
+.kg-page .bl-card { padding: 24px; }
+.kg-page .bl-card p, .kg-page .bl-list { font-size: 14px; line-height: 1.5; color: #111; }
+.kg-page .bl-card__h { font: 600 18px/1.3 var(--sans); letter-spacing: -0.03em; color: #111; margin-bottom: 8px; }
+.kg-page .bl-card--lav { background: #ebe9ff; }
+.kg-page .bl-card--soft { background: #f9f8f6; }
+.kg-page .bl-content > section p, .kg-problems li, .kg-persona ul, .kg-pains p, .kg-table, .kg-dec dd, .kg-zones li, .kg-next li, .kg-nda, .kg-flow p, .kg-principles li { font-size: 14px; line-height: 1.5; }
+.kg-page .bl-content > section p.bl-rd__hmw { font: 500 clamp(22px, 2.3vw, 28px)/1.25 var(--sans); letter-spacing: -0.03em; color: #111; margin-top: 100px; } /* the How-might-we line keeps its large size */
+#problem > .bl-h2 { margin-bottom: 8px; }
+.kg-page .bl-content > section p.kg-problem-line { font: 600 15px/1.4 var(--sans); letter-spacing: -0.02em; color: var(--bl-ink); } /* same font as the problem card titles */ /* problem line sits close under its heading */
+.kg-nda { background: #fbfbfc; border: 0; padding: 18px 24px; }
+/* Workflow diagram (above the problem) */
+.bl-page ol.kg-wf { list-style: none; margin: 24px 0 0; padding: 0; background: none; display: grid; grid-template-columns: 0.8fr 1fr 1.2fr 1.1fr 1fr; gap: 36px; align-items: center; }
+.kg-wf > li { position: relative; font-size: 14px; line-height: 1.5; color: #444; background: #fff; border: 1px solid #e6e4f2; border-radius: 24px; padding: 18px; min-height: 190px; display: flex; flex-direction: column; justify-content: center; text-align: center; }
+.kg-wf > li b { display: block; font: 600 15px/1.3 var(--sans); letter-spacing: -0.02em; color: #111; margin-bottom: 4px; }
+.kg-wf > li:not(:last-child)::after { content: "→"; position: absolute; right: -28px; top: 50%; transform: translateY(-50%); font-size: 18px; color: #9a97aa; }
+.kg-wf__n { width: 24px; height: 24px; border-radius: 50%; background: #ebe9ff; color: #5548d4; font: 600 12px/24px var(--sans); text-align: center; margin-bottom: 10px; }
+.kg-wf > li.kg-wf__people { background: none; border: 0; padding: 0; gap: 18px; align-items: center; }
+.kg-wf__person { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.kg-wf__person b { margin: 0; font-size: 14px; }
+.kg-wf__av { width: 64px; height: 64px; border-radius: 50%; background: #ebe9ff; color: #5548d4; display: grid; place-items: center; }
+.kg-wf__av svg { width: 34px; height: 34px; }
+.kg-wf ul { list-style: none; margin: 2px 0 0; padding: 0; }
+.kg-wf ul li { padding-left: 12px; position: relative; }
+.kg-wf ul li::before { content: ""; position: absolute; left: 0; top: 9px; width: 5px; height: 5px; border-radius: 50%; background: #5548d4; }
+.kg-wf > li.kg-wf__end { background: none; border: 0; padding: 0; color: #111; }
+.kg-wf > li.kg-wf__end b { color: #111; }
+.kg-wf__end .kg-wf__n { background: rgba(255,255,255,.18); color: #fff; }
+@media (max-width: 900px) {
+  .kg-wf { grid-template-columns: 1fr; gap: 30px; }
+  .kg-wf > li.kg-wf__people { flex-direction: row; justify-content: center; gap: 40px; }
+  .kg-wf > li:not(:last-child)::after { content: "↓"; right: auto; left: 50%; top: auto; bottom: -27px; transform: translateX(-50%); }
+}
+/* Workflow as ovals on a dotted board */
+.bl-page ol.kg-ov { list-style: none; margin: 24px 0 0; padding: 0; display: flex; align-items: center; justify-content: space-between; gap: 30px;
+  background: none; }
+.kg-ov li { position: relative; flex: 1 1 0; aspect-ratio: 1.12 / 1; display: grid; place-items: center; text-align: center; padding: 0 24px;
+  border-radius: 50%; background: #cfe6ff; border: 0; font-size: 13px; line-height: 1.5; color: #111; }
+.kg-ov b { font-weight: 600; }
+.kg-ov li:not(:last-child)::after { content: ""; position: absolute; left: calc(100% + 4px); top: 50%; width: 20px; height: 2px; background: #d2d2d6; }
+.kg-ov li:not(:last-child)::before { content: ""; position: absolute; left: calc(100% + 15px); top: calc(50% - 5px); width: 10px; height: 10px; border-top: 2px solid #d2d2d6; border-right: 2px solid #d2d2d6; transform: rotate(45deg); transform-origin: center; margin-top: 0; }
+@media (max-width: 900px) {
+  .bl-page ol.kg-ov { flex-direction: column; gap: 40px; padding: 0; }
+  .kg-ov li { width: 100%; max-width: 300px; }
+  .kg-ov li:not(:last-child)::after { left: 50%; top: calc(100% + 6px); width: 2px; height: 28px; }
+  .kg-ov li:not(:last-child)::before { left: calc(50% - 5px); top: calc(100% + 24px); transform: rotate(135deg); }
+}
+.kg-ov li.kg-ov__people { flex: 0 0 auto; aspect-ratio: auto; background: none; border: 0; border-radius: 0; padding: 0; }
+.kg-ov__people > span { display: flex; flex-direction: column; gap: 14px; }
+.kg-ov__person { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.kg-ov__person b { font-size: 13px; }
+.kg-ov__av { width: 100px; display: block; }
+.kg-ov__av img { width: 100%; height: auto; display: block; }
+@media (max-width: 900px) { .kg-ov__people > span { flex-direction: row; gap: 32px; } }
+/* Curved arrow from the scenario down to the problem */
+.kg-ov-link { width: calc(160px + 0.375 * (100% - 220px)); height: 130px; margin-top: -32px; }
+.kg-ov-link svg { width: 100%; height: 100%; display: block; overflow: visible; }
+.bl-section#workflow + #problem { padding-top: 14px; }
+@media (max-width: 900px) { .kg-ov-link { display: none; } .bl-section#workflow + #problem { padding-top: 80px; } }
+/* Features list */
+.kg-page .bl-content > section p.kg-thanks { font: 600 clamp(26px, 2.7vw, 34px)/1.2 var(--sans); letter-spacing: -0.03em; color: #111; }
+.kg-page .bl-section#reflection { padding-top: 70px; }
+.kg-page .bl-section#decisions { padding-top: 110px; }
+.kg-page #decisions .bl-gap { margin-top: 0; }
+.kg-page #decisions .bl-gap + .kg-dec { padding-top: 0; border-top: 0; }
+.kg-page .bl-content > section .kg-sol-h { margin-bottom: 14px; }
+.kg-page .bl-content > section .kg-sol-sub { margin: 0 0 12px; font-weight: 500; font-size: 17px; color: #6b6b72; }
+.kg-feats { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 0; padding: 0; }
+.kg-feats li { padding: 22px 24px; background: #2b2b2e; font-size: 14px; line-height: 1.5; color: #ececee; }
+.kg-feats b { display: block; font: 600 15px/1.3 var(--sans); letter-spacing: -0.02em; color: #fff; margin-bottom: 6px; }
+@media (max-width: 900px) { .kg-feats { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .kg-feats { grid-template-columns: 1fr; } }
+/* Problem: one big line + short pointers */
+.kg-page .bl-content > section .kg-points__h { margin: 40px 0 0; }
+.kg-page .bl-content > section p.kg-problem-big { font: 600 clamp(24px, 2.6vw, 32px)/1.2 var(--sans); letter-spacing: -0.035em; color: #111; margin: 4px 0 0; }
+.kg-points { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 36px 0 0; padding: 0; }
+.kg-points li { padding: 20px 22px; background: #eef5ff; color: #111; font-size: 14px; line-height: 1.5; }
+.kg-points b { display: block; font: 600 15px/1.3 var(--sans); letter-spacing: -0.02em; color: #111; margin-bottom: 4px; }
+@media (max-width: 900px) { .kg-points { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .kg-points { grid-template-columns: 1fr; } }
+.kg-problems li { background: #f9f8f6; padding: 22px 24px; }
+.kg-problems b, .kg-next b { font: 600 15px/1.3 var(--sans); letter-spacing: -0.02em; }
+.kg-persona { background: #f9f8f6; padding: 24px; }
+.kg-persona__name { font: 600 16px/1.3 var(--sans); letter-spacing: -0.02em; }
+.kg-persona h4, .kg-ia__col h4, .kg-dec dt, .kg-table th { font: 600 13px/1.3 var(--sans); text-transform: none; letter-spacing: -0.01em; color: var(--bl-muted); }
+.kg-pains p { background: #fbfbfc; border-color: #ecebf2; }
+.kg-pains span { font-size: 12px; text-transform: none; letter-spacing: 0; }
+.kg-table-wrap { border-radius: 0; }
+.kg-table th { background: #fafafa; }
+.kg-principles li { border-radius: 9px; background: #5548d4; color: #ebe9ff; padding: 24px; }
+.kg-principles li::before { font: 600 14px/1 var(--sans); letter-spacing: 0; color: #fff; margin-bottom: 14px; }
+.kg-principles b { font: 600 16px/1.3 var(--sans); letter-spacing: -0.02em; }
+.kg-ia__col { background: #fafafa; }
+.kg-ia__col li { border-radius: 6px; }
+.kg-next li { background: #fbfbfc; }
+.kg-dec__title { font: 600 17px/1.3 var(--sans); letter-spacing: -0.02em; margin: 0 0 4px; } /* same as the Bloopy flow titles */
+.kg-page .bl-content > section p.kg-dec__lead { font-size: 14px; line-height: 1.5; color: var(--bl-text); max-width: 460px; }
+
+.kg-shot img, .kg-flow img { border-radius: 10px; box-shadow: none; border: 1px solid #e2e1ea; }
+.kg-from img { border-radius: 10px; }
+.kg-shot figcaption, .kg-from figcaption { font-size: 13px; }
+/* ---------- Pain points as Miro-style sticky notes on a dotted board ---------- */
+.kg-pains {
+  grid-template-columns: repeat(6, 1fr);
+  gap: 22px 18px; padding: 28px 24px 30px; margin-top: 18px;
+  background-color: #fbfbfc;
+  background-image: radial-gradient(#e4e4ea 1px, transparent 1.2px);
+  background-size: 18px 18px;
+}
+.kg-pains p.kg-note {
+  position: relative; min-height: 138px; display: flex; flex-direction: column; justify-content: space-between;
+  padding: 14px 14px 12px; border: 0; border-radius: 2px;
+  font: 500 13px/1.35 var(--sans); color: #1f1f24;
+  box-shadow: 0 1px 1px rgba(0,0,0,0.06), 0 6px 12px -6px rgba(0,0,0,0.18);
+}
+.kg-pains p.kg-note:nth-child(3n+1) { transform: rotate(-1.2deg); }
+.kg-pains p.kg-note:nth-child(3n+2) { transform: rotate(0.8deg); }
+.kg-pains p.kg-note:nth-child(3n)   { transform: rotate(-0.4deg); }
+.kg-pains p.kg-note--both      { background: #fff8c4; }  /* Miro yellow */
+.kg-pains p.kg-note--scientist { background: #d4e6fb; }  /* Miro blue */
+.kg-pains p.kg-note--clinician { background: #ffe0ec; }  /* Miro pink */
+.kg-pains p.kg-note span { margin-top: 10px; font: 600 11px/1 var(--sans); letter-spacing: 0.02em; color: rgba(31,31,36,0.55); text-transform: none; }
+/* ---------- Workspace pins: hover or focus a number to read what that area does ---------- */
+.kg-pin { cursor: help; outline: none; transition: box-shadow 0.2s; z-index: 2; }
+.kg-pin:hover, .kg-pin:focus-visible { box-shadow: 0 0 0 7px rgba(81, 70, 229, 0.28); z-index: 5; }
+.kg-pin__tip {
+  position: absolute; left: 50%; bottom: calc(100% + 12px);
+  width: 230px; padding: 10px 12px; border-radius: 8px;
+  background: #16171d; color: #d9dae2; text-align: left;
+  font: 400 12.5px/1.45 var(--sans); letter-spacing: 0;
+  box-shadow: 0 10px 24px rgba(16, 17, 29, 0.22);
+  opacity: 0; pointer-events: none; transform: translate(-50%, 4px);
+  transition: opacity 0.18s, transform 0.18s;
+}
+.kg-pin__tip b { display: block; margin-bottom: 2px; color: #fff; font-weight: 600; }
+.kg-pin:hover .kg-pin__tip, .kg-pin:focus .kg-pin__tip { opacity: 1; transform: translate(-50%, 0); }
+/* pins near the right edge open to the left; the top pin opens downwards */
+.kg-pin--r .kg-pin__tip { left: auto; right: -8px; transform: translate(0, 4px); }
+.kg-pin--r:hover .kg-pin__tip, .kg-pin--r:focus .kg-pin__tip { transform: translate(0, 0); }
+.kg-pin--below .kg-pin__tip { bottom: auto; top: calc(100% + 12px); }
+/* ---------- Final flow captions: number in a circle on the left, text block beside it ---------- */
+.kg-page .bl-content > section .kg-flow p { display: flex; align-items: flex-start; gap: 12px; } /* circle lines up with the top of the caption */
+.kg-flow p::before { flex: none; width: 34px; height: 34px; margin-right: 0; font-size: 13px; vertical-align: 0; }
+/* ---------- Final flow lightbox ---------- */
+.kg-flow a { cursor: zoom-in; }
+.kg-lightbox { position: fixed; inset: 0; z-index: 1000; display: flex; align-items: center; justify-content: center; gap: 16px; padding: 48px 72px; background: rgba(16, 17, 24, 0.82); }
+.kg-lightbox[hidden] { display: none; }
+.kg-lightbox__fig { margin: 0; max-width: min(1280px, 100%); max-height: 100%; display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.kg-lightbox__fig img { display: block; max-width: 100%; max-height: calc(100vh - 150px); width: auto; height: auto; border-radius: 10px; background: #fff; }
+.kg-lightbox__fig figcaption { color: #e8e8ee; font: 400 14px/1.5 var(--sans); text-align: center; max-width: 720px; }
+.kg-lightbox__close, .kg-lightbox__nav { flex: none; display: grid; place-items: center; border: 0; border-radius: 50%; background: rgba(255,255,255,0.12); color: #fff; cursor: pointer; transition: background 0.2s; }
+.kg-lightbox__close:hover, .kg-lightbox__nav:hover { background: rgba(255,255,255,0.24); }
+.kg-lightbox__close { position: absolute; top: 18px; right: 22px; width: 40px; height: 40px; font-size: 26px; line-height: 1; }
+.kg-lightbox__nav { width: 44px; height: 44px; font-size: 30px; line-height: 1; }
+@media (max-width: 760px) { .kg-lightbox { padding: 56px 10px; gap: 6px; } .kg-lightbox__nav { width: 34px; height: 34px; font-size: 24px; } }
 /* ---------- Responsive ---------- */
 @media (max-width: 1000px) {
+  .kg-pains { grid-template-columns: repeat(3, 1fr); }
   .kg-dec { grid-template-columns: 1fr; gap: 22px; }
   .kg-dec__text { position: static; }
   .kg-ia { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 760px) {
-  .kg-problems, .kg-personas, .kg-pains, .kg-principles, .kg-zones, .kg-from, .kg-flow, .kg-ia { grid-template-columns: 1fr; }
+  .kg-pains { grid-template-columns: repeat(2, 1fr); }
+  .kg-problems, .kg-personas, .kg-principles, .kg-zones, .kg-from, .kg-flow, .kg-ia { grid-template-columns: 1fr; }
   .kg-dec--wide .kg-dec__text { grid-template-columns: 1fr; }
   .kg-next li { grid-template-columns: 1fr; gap: 4px; }
   .kg-pin { width: 22px; height: 22px; font-size: 11px; box-shadow: 0 0 0 3px rgba(81, 70, 229, 0.2); }
