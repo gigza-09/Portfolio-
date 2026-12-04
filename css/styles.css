@@ -792,3 +792,4 @@ ul { list-style: none; }
 @keyframes gsmFp { 0% { opacity: 0; } 3% { opacity: .85; } 45% { opacity: .5; } 70%, 100% { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .gsm__spark, .gsm__elders { animation: none; } .gsm__fp { animation: none; opacity: .5; } }
 .hero__kern { margin-left: -0.04em; }
+.hero__kern-e { margin-left: 0.018em; }
