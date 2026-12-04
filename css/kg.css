@@ -253,7 +253,7 @@
 /* Features list */
 .kg-page .bl-content > section p.kg-thanks { font: 600 clamp(26px, 2.7vw, 34px)/1.2 var(--sans); letter-spacing: -0.03em; color: #111; }
 .kg-page .bl-section#reflection { padding-top: 70px; }
-.kg-page .bl-section#decisions { padding-top: 110px; }
+.kg-page .bl-section#decisions { padding-top: 96px; }
 .kg-page #decisions .bl-gap { margin-top: 0; }
 .kg-page #decisions .bl-gap + .kg-dec { padding-top: 0; border-top: 0; }
 .kg-page .bl-content > section .kg-sol-h { margin-bottom: 14px; }

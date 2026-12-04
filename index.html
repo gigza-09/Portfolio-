@@ -11,8 +11,8 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32.png?v=7" />
   <link rel="icon" type="image/png" sizes="512x512" href="assets/favicon/favicon-512.png?v=7" />
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png?v=7" />
-  <link href="https://fonts.googleapis.com/css2?family=Carattere&family=Geist:wght@400;500;600;700&family=Instrument+Sans:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter:wght@700&family=Newsreader:ital,wght@1,300&family=Outfit:wght@500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css?v=86" />
+  <link href="https://fonts.googleapis.com/css2?family=Carattere&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@500;600&family=Instrument+Sans:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter:wght@700&family=Newsreader:ital,wght@1,300&family=Outfit:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=140" />
 </head>
 <body>
 
@@ -87,38 +87,113 @@
         <div class="projects">
           <article class="project reveal">
             <a href="case-study-kg.html" class="project__link">
-              <div class="project__thumb" style="background-image:url('assets/case-studies/kg/thumb.jpg')" role="img" aria-label="KG Hub canvas with several knowledge graphs connected by shared entities"></div>
+              <div class="project__thumb kgm" role="img" aria-label="Animated KG Hub workspace: a knowledge graph builds up, a question is typed, the answer highlights drugs and resistance routes, and an AI summary appears">
+                <div class="kgm__win" aria-hidden="true">
+                  <div class="kgm__top">
+                    <i class="kgm__logo"></i><span class="kgm__crumb">Lung Cancer Atlas <em>/</em> <b>EGFR resistance</b></span>
+                    <span class="kgm__tabs"><b>Graph</b><span>Canvas</span><span>Table</span></span>
+                  </div>
+                  <div class="kgm__side">
+                    <small>PAGES</small>
+                    <p class="is-on"><i></i>EGFR resistance</p><p><i></i>Trial evidence</p><p><i></i>Patient cohort</p>
+                    <small>LAYERS</small>
+                    <p><i style="background:#e5487a"></i>Diseases</p><p><i style="background:#3b82f6"></i>Genes</p><p><i style="background:#8b5cf6"></i>Biomarkers</p><p><i style="background:#f07a3a"></i>Drugs</p><p><i style="background:#14a37f"></i>Pathways</p>
+                  </div>
+                  <div class="kgm__canvas">
+                    <svg class="kgm__graph" viewBox="0 0 300 220">
+                      <line class="kgm-e" style="--d:.35s" x1="150" y1="35" x2="150" y2="115" pathLength="1"/>
+                      <line class="kgm-e kgm-e--hi" style="--d:.35s" x1="82" y1="52" x2="150" y2="115" pathLength="1"/>
+                      <line class="kgm-e kgm-e--hi" style="--d:.35s" x1="70" y1="120" x2="150" y2="115" pathLength="1"/>
+                      <line class="kgm-e kgm-e--hi" style="--d:.35s" x1="232" y1="62" x2="150" y2="115" pathLength="1"/>
+                      <line class="kgm-e" style="--d:.35s" x1="240" y1="140" x2="150" y2="115" pathLength="1"/>
+                      <line class="kgm-e" style="--d:.35s" x1="196" y1="190" x2="150" y2="115" pathLength="1"/>
+                      <line class="kgm-e kgm-e--hi" style="--d:.35s" x1="70" y1="120" x2="82" y2="52" pathLength="1"/>
+                      <line class="kgm-e" style="--d:.35s" x1="92" y1="188" x2="70" y2="120" pathLength="1"/>
+                      <g class="kgm-node" transform="translate(150 115)" style="--c:#3b82f6;--d:0s"><g class="kgm-dot"><circle r="13" class="kgm-ripple"/><circle r="13" class="kgm-ripple kgm-ripple--2"/><circle r="19" class="kgm-halo"/><circle r="13" class="kgm-ring0"/><circle r="5"/></g><text y="27">EGFR</text></g>
+                      <g class="kgm-node kgm-dim" transform="translate(150 35)" style="--c:#e5487a;--d:0s"><g class="kgm-dot"><circle r="14" class="kgm-halo"/><circle r="9" class="kgm-ring0"/><circle r="3.5"/></g><text y="-14">NSCLC</text></g>
+                      <g class="kgm-node kgm-hit" transform="translate(82 52)" style="--c:#8b5cf6;--d:0s"><g class="kgm-dot"><circle r="14" class="kgm-halo"/><circle r="8" class="kgm-ring0"/><circle r="3.5"/><circle r="13" class="kgm-ring"/></g><text y="-15">C797S</text></g>
+                      <g class="kgm-node kgm-hit" transform="translate(70 120)" style="--c:#f07a3a;--d:0s"><g class="kgm-dot"><circle r="15" class="kgm-halo"/><circle r="10" class="kgm-ring0"/><circle r="4"/><circle r="15" class="kgm-ring"/></g><text y="23">Osimertinib</text></g>
+                      <g class="kgm-node kgm-hit" transform="translate(232 62)" style="--c:#8b5cf6;--d:0s"><g class="kgm-dot"><circle r="14" class="kgm-halo"/><circle r="8" class="kgm-ring0"/><circle r="3.5"/><circle r="13" class="kgm-ring"/></g><text y="-15">MET amp.</text></g>
+                      <g class="kgm-node kgm-dim" transform="translate(240 140)" style="--c:#f07a3a;--d:0s"><g class="kgm-dot"><circle r="14" class="kgm-halo"/><circle r="8" class="kgm-ring0"/><circle r="3.5"/></g><text y="21">Gefitinib</text></g>
+                      <g class="kgm-node kgm-dim" transform="translate(196 190)" style="--c:#14a37f;--d:0s"><g class="kgm-dot"><circle r="14" class="kgm-halo"/><circle r="8" class="kgm-ring0"/><circle r="3.5"/></g><text y="21">MAPK</text></g>
+                      <g class="kgm-node kgm-dim" transform="translate(92 188)" style="--c:#d4a514;--d:0s"><g class="kgm-dot"><circle r="14" class="kgm-halo"/><circle r="8" class="kgm-ring0"/><circle r="3.5"/></g><text y="21">FLAURA</text></g>
+                    </svg>
+                    <div class="kgm__ask"><i class="kgm__spark">&#10022;</i><span class="kgm__field"><span class="kgm__ph">Ask about this graph&hellip; &ldquo;Which drugs does C797S resist?&rdquo;</span><span class="kgm__type"><i style="--i:0">W</i><i style="--i:1">h</i><i style="--i:2">i</i><i style="--i:3">c</i><i style="--i:4">h</i><i style="--i:5">&nbsp;</i><i style="--i:6">d</i><i style="--i:7">r</i><i style="--i:8">u</i><i style="--i:9">g</i><i style="--i:10">s</i><i style="--i:11">&nbsp;</i><i style="--i:12">s</i><i style="--i:13">t</i><i style="--i:14">o</i><i style="--i:15">p</i><i style="--i:16">&nbsp;</i><i style="--i:17">w</i><i style="--i:18">o</i><i style="--i:19">r</i><i style="--i:20">k</i><i style="--i:21">i</i><i style="--i:22">n</i><i style="--i:23">g</i><i style="--i:24">?</i></span><i class="kgm__caret"></i></span><span class="kgm__mention">@ Mention</span><b class="kgm__send"><span class="kgm__arrow">&#8593;</span><i class="kgm__spin"></i></b></div>
+                    <div class="kgm__card">
+                      <span class="kgm__chip">&#10022; AI summary</span>
+                      <p><b>2 resistance routes</b> bypass EGFR</p>
+                      <i></i><i></i><i class="s"></i>
+                      <span class="kgm__tags"><em>C797S</em><em>MET amp.</em></span>
+                    </div>
+                  </div>
+                  <span class="kgm__cur"><svg viewBox="0 0 16 16"><path d="M2 1.5l11 6.2-4.8 1.1-2.3 4.6z"/></svg></span>
+                  <span class="kgm__cur kgm__cur--peer"><svg viewBox="0 0 16 16"><path d="M2 1.5l11 6.2-4.8 1.1-2.3 4.6z"/></svg><b>Anika K.</b></span>
+                </div>
+              </div>
               <div class="project__info">
                 <div>
-                  <h3 class="project__title">KG Hub - Making biomedical knowledge graphs usable</h3>
-                  <p class="project__desc">A workspace where researchers and clinicians ask, map and edit knowledge graphs without writing queries. Under NDA 🔒</p>
+                  <h3 class="project__title">KG Hub - Making biomedical knowledge easy to explore</h3>
+                  <p class="project__desc">A collaborative workspace where clinicians and researchers explore, question and validate biomedical data in plain language. Under NDA 🔒</p>
                 </div>
-                <p class="project__type">Project type: B2B SaaS, AI, Data-heavy UI</p>
+                <p class="project__type"><span>B2B SaaS</span><span>AI</span><span>Data-heavy UI</span></p>
               </div>
             </a>
           </article>
           <article class="project reveal">
             <a href="case-study-bloopy.html" class="project__link">
-              <div class="project__thumb" style="background-image:url('assets/case-studies/bloopy/thumb.jpg')" role="img" aria-label="Bloopy app on a phone, surrounded by activity tiles"></div>
+              <div class="project__thumb blm" style="background-image:url('assets/case-studies/bloopy/thumb-bg.jpg?v=5')" role="img" aria-label="Bloopy app on a phone, playing the Sense flow: choosing Sense, scratching to reveal a prompt, then the prompt card">
+                <div class="blm__stage" aria-hidden="true">
+                  <img class="blm__card" src="assets/case-studies/bloopy/thumb-cards/explore.png?v=7" style="left:0px;top:280px;--r:1.2deg;--d:0s" alt="" />
+                  <img class="blm__card" src="assets/case-studies/bloopy/thumb-cards/observe.png?v=7" style="left:117px;top:362px;--r:0.9deg;--d:-1.6s" alt="" />
+                  <img class="blm__card" src="assets/case-studies/bloopy/thumb-cards/move.png?v=7" style="left:212px;top:261px;--r:1.4deg;--d:-0.8s" alt="" />
+                  <img class="blm__card" src="assets/case-studies/bloopy/thumb-cards/craft.png?v=7" style="left:605px;top:255px;--r:1deg;--d:-2.2s" alt="" />
+                  <img class="blm__card" src="assets/case-studies/bloopy/thumb-cards/reflect.png?v=7" style="left:720px;top:327px;--r:1.3deg;--d:-0.4s" alt="" />
+                  <img class="blm__card" src="assets/case-studies/bloopy/thumb-cards/sense.png?v=7" style="left:837px;top:243px;--r:0.8deg;--d:-1.2s" alt="" />
+                  <i class="blm__spark" style="left:366px;top:233px;--d:0s"></i>
+                  <i class="blm__spark" style="left:127px;top:470px;--d:-1.1s"></i>
+                  <i class="blm__spark" style="left:843px;top:338px;--d:-2.2s"></i>
+                  <div class="blm__screen">
+                    <img class="blm__s blm__s1" src="assets/case-studies/bloopy/flows/screens/f3-01.jpg" alt="" />
+                    <img class="blm__s blm__s2" src="assets/case-studies/bloopy/flows/screens/f3-02.jpg" alt="" />
+                    <img class="blm__s blm__s3" src="assets/case-studies/bloopy/flows/screens/f3-03.jpg" alt="" />
+                    <img class="blm__s blm__s4" src="assets/case-studies/bloopy/flows/screens/f3-04.jpg" alt="" />
+                    <i class="blm__tap"></i>
+                  </div>
+                  <img class="blm__hand" src="assets/case-studies/bloopy/thumb-hand.png?v=5" alt="" />
+                </div>
+              </div>
               <div class="project__info">
                 <div>
                   <h3 class="project__title">Bloopy - Exploring life beyond work</h3>
                   <p class="project__desc">A gamified app that helps working professionals switch off from work, reconnect with what they enjoy, and recover together.</p>
                 </div>
-                <p class="project__type">Project type: Mobile App, Behavioral Design, B2C</p>
+                <p class="project__type"><span>Mobile App</span><span>Behavioral Design</span><span>Gamification</span></p>
               </div>
             </a>
           </article>
 
           <article class="project reveal">
             <a href="case-study-gams.html" class="project__link">
-              <div class="project__thumb" style="background-image:url('assets/case-studies/gams/thumb-slide.jpg')" role="img" aria-label="Illustration of three older men walking together"></div>
+              <div class="project__thumb gsm" style="background-image:url('assets/case-studies/gams/thumb-slide-bg.jpg')" role="img" aria-label="Illustration of three older men walking together">
+                <img class="gsm__spark" src="assets/case-studies/gams/sparkle.png" alt="" />
+                <i class="gsm__fp" style="left:97.0%;top:84.2%;--dl:0.00s"><svg viewBox="0 0 34 14"><ellipse cx="10" cy="7" rx="9.5" ry="6.2"/><ellipse cx="27" cy="7" rx="5.5" ry="5.2"/></svg></i>
+                <i class="gsm__fp" style="left:93.1%;top:86.4%;--dl:0.40s"><svg viewBox="0 0 34 14"><ellipse cx="10" cy="7" rx="9.5" ry="6.2"/><ellipse cx="27" cy="7" rx="5.5" ry="5.2"/></svg></i>
+                <i class="gsm__fp" style="left:89.2%;top:84.2%;--dl:0.80s"><svg viewBox="0 0 34 14"><ellipse cx="10" cy="7" rx="9.5" ry="6.2"/><ellipse cx="27" cy="7" rx="5.5" ry="5.2"/></svg></i>
+                <i class="gsm__fp" style="left:85.3%;top:86.4%;--dl:1.20s"><svg viewBox="0 0 34 14"><ellipse cx="10" cy="7" rx="9.5" ry="6.2"/><ellipse cx="27" cy="7" rx="5.5" ry="5.2"/></svg></i>
+                <i class="gsm__fp" style="left:81.4%;top:84.2%;--dl:1.60s"><svg viewBox="0 0 34 14"><ellipse cx="10" cy="7" rx="9.5" ry="6.2"/><ellipse cx="27" cy="7" rx="5.5" ry="5.2"/></svg></i>
+                <i class="gsm__fp" style="left:77.5%;top:86.4%;--dl:2.00s"><svg viewBox="0 0 34 14"><ellipse cx="10" cy="7" rx="9.5" ry="6.2"/><ellipse cx="27" cy="7" rx="5.5" ry="5.2"/></svg></i>
+                <i class="gsm__fp" style="left:73.6%;top:84.2%;--dl:2.40s"><svg viewBox="0 0 34 14"><ellipse cx="10" cy="7" rx="9.5" ry="6.2"/><ellipse cx="27" cy="7" rx="5.5" ry="5.2"/></svg></i>
+                <i class="gsm__fp" style="left:69.7%;top:86.4%;--dl:2.80s"><svg viewBox="0 0 34 14"><ellipse cx="10" cy="7" rx="9.5" ry="6.2"/><ellipse cx="27" cy="7" rx="5.5" ry="5.2"/></svg></i>
+                <i class="gsm__fp" style="left:65.8%;top:84.2%;--dl:3.20s"><svg viewBox="0 0 34 14"><ellipse cx="10" cy="7" rx="9.5" ry="6.2"/><ellipse cx="27" cy="7" rx="5.5" ry="5.2"/></svg></i>
+                <i class="gsm__fp" style="left:61.9%;top:86.4%;--dl:3.60s"><svg viewBox="0 0 34 14"><ellipse cx="10" cy="7" rx="9.5" ry="6.2"/><ellipse cx="27" cy="7" rx="5.5" ry="5.2"/></svg></i>
+                <img class="gsm__elders" src="assets/case-studies/gams/hero-elders.png" alt="" />
+              </div>
               <div class="project__info">
                 <div>
                   <h3 class="project__title">Designing Visualisations for Group Activity Metrics</h3>
-                  <p class="project__desc">Contextual insights from older adult walking communities across India. Special mention @ India HCI 2026 SRC 🌟</p>
+                  <p class="project__desc">Contextual insights from older adult walking communities across India. Special mention @ India HCI 2026 SRC <img class="award-ico" src="assets/case-studies/gams/award-badge.png?v=2" alt="" /></p>
                 </div>
-                <p class="project__type">Project type: HCI Research, Data Visualisation</p>
+                <p class="project__type"><span>HCI Research</span><span>Data Visualisation</span><span>Social Impact</span></p>
               </div>
             </a>
           </article>
@@ -146,12 +221,12 @@
                 <div class="exp__time"><strong>2025 -26</strong><span>1+ Year</span></div>
               </li>
               <li class="exp">
-                <div class="exp__logo"><img src="assets/figma/experience/logo-orrgn.png" alt="Orrgn Studios" width="47" height="46" style="border-radius:4.3px" /></div>
+                <div class="exp__logo"><img src="assets/figma/experience/logo-orrgn.png" alt="Orrgn Studios" width="47" height="46" style="border-radius:4.3px;margin-left:3px" /></div>
                 <div class="exp__role"><strong>UX Design Intern</strong><span>Orrgn Studios</span></div>
                 <div class="exp__time"><strong>2025</strong><span>3 Months</span></div>
               </li>
               <li class="exp">
-                <div class="exp__logo"><img src="assets/figma/experience/logo-encora-2.png" alt="Encora" width="60" height="60" /></div>
+                <div class="exp__logo"><img src="assets/figma/experience/logo-encora-2.png" alt="Encora" width="60" height="60" style="margin-left:-6px" /></div>
                 <div class="exp__role"><strong>UX Design Intern</strong><span>Encora Inc.</span></div>
                 <div class="exp__time"><strong>2025</strong><span>3 Months</span></div>
               </li>
@@ -207,6 +282,13 @@
     </div>
   </footer>
 
+  <script>
+    (function () {
+      var el = document.querySelector('.blm'); if (!el) return;
+      var fit = function () { el.style.setProperty('--blm-s', el.clientWidth / 988); };
+      fit(); if ('ResizeObserver' in window) new ResizeObserver(fit).observe(el); else window.addEventListener('resize', fit);
+    })();
+  </script>
   <script src="js/main.js?v=60"></script>
 </body>
 </html>

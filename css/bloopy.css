@@ -298,10 +298,10 @@
 }
 /* "Emerging behavioural patterns": dark 2-column cards, last one full width */
 .bl-patterns { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
-.bl-patterns li { background: #5548d4; border-radius: 9px; padding: 28px 24px 30px; min-height: 112px; margin: 0; }
+.bl-patterns li { background: #333338; border-radius: 9px; padding: 28px 24px 30px; min-height: 112px; margin: 0; }
 .bl-patterns__wide { grid-column: 1 / -1; }
 .bl-patterns h3 { font: 500 16px/1.3 var(--sans); letter-spacing: -0.02em; color: #fff; margin-bottom: 4px; }
-.bl-patterns p { font-size: 14px; line-height: 1.4; color: #ebe9ff; max-width: 400px; }
+.bl-patterns p { font-size: 14px; line-height: 1.4; color: #d6d6da; max-width: 400px; }
 .bl-patterns__wide p { max-width: none; }
 /* plain-text How Might We after the feedback loop */
 .bl-rd__hmw { margin-top: 96px; max-width: 27.5em; font: 500 clamp(22px, 2.3vw, 28px)/1.3 var(--sans); letter-spacing: -0.03em; color: #111; }
@@ -554,7 +554,7 @@
 .bl-persona img { display: block; height: 190px; width: auto; margin: 18px auto 14px; mix-blend-mode: multiply; }
 .bl-persona__name { font-weight: 500; color: var(--bl-ink); margin-bottom: 8px; }
 .bl-persona p { font-size: 14.5px; }
-.bl-persona__need { padding-left: 12px; border-left: 2px solid var(--bl-purple); color: var(--bl-ink); }
+.bl-persona__need { padding-left: 12px; border-left: 2px solid #111; color: var(--bl-ink); }
 .bl-persona .bl-chips { margin-top: 18px; display: grid; grid-template-columns: repeat(2, max-content); gap: 8px; }
 .bl-persona .bl-chips li { padding: 6px 11px; font-size: 12.5px; white-space: nowrap; text-align: center; }
 @media (max-width: 1100px) { .bl-persona .bl-chips { grid-template-columns: 1fr 1fr; } .bl-persona .bl-chips li { white-space: normal; } }
@@ -639,7 +639,7 @@
   width: 72%;
   padding: 10px 14px;
   border-radius: 999px;
-  background: #7d72fc;
+  background: #333338;
   color: #fff;
   font: 600 13px/1.3 var(--sans);
   letter-spacing: -0.01em;
@@ -1002,7 +1002,7 @@
 @media (max-width: 760px) { .bl-jy-img { overflow-x: auto; } .bl-jy-art { min-width: 760px; } }
 /* journey phases: same solid purple pills as 'The process followed' */
 .bl-page ol.bl-jy-phases { list-style: none; margin: 40px 0 0; padding: 0; display: flex; gap: 6px; }
-.bl-jy-phases li { flex: 1 1 auto; margin: 0; padding: 10px 14px; border-radius: 999px; background: #dfdbfd; color: var(--bl-ink); font: 600 13px/1.3 var(--sans); letter-spacing: -0.01em; text-align: center; white-space: nowrap; }
+.bl-jy-phases li { flex: 1 1 auto; margin: 0; padding: 10px 14px; border-radius: 999px; background: #333338; color: #fff; font: 600 13px/1.3 var(--sans); letter-spacing: -0.01em; text-align: center; white-space: nowrap; }
 .bl-jy-phases li:nth-child(4) { flex-grow: 2.4; } /* 'Recover' spans the two-path stage above */
 @media (max-width: 860px) { .bl-jy-phases { flex-wrap: wrap; } .bl-jy-phases li { flex: 1 1 40%; } }
 /* one body size across the Bloopy page */
