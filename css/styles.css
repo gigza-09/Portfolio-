@@ -172,7 +172,7 @@ ul { list-style: none; }
   white-space: nowrap;
 }
 .hero__hello { left: 1.52%; top: 45.4%; }
-.hero__role { right: 0.72%; top: 91.0%; }
+.hero__role { right: 0.72%; top: 88.5%; }
 .hero__name {
   font: italic 400 12.736cqw/1.29 var(--serif);
   text-transform: uppercase;
@@ -791,3 +791,4 @@ ul { list-style: none; }
 .gsm__fp svg { display: block; width: 100%; height: auto; fill: #d9cbbd; }
 @keyframes gsmFp { 0% { opacity: 0; } 3% { opacity: .85; } 45% { opacity: .5; } 70%, 100% { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .gsm__spark, .gsm__elders { animation: none; } .gsm__fp { animation: none; opacity: .5; } }
+.hero__kern { margin-left: -0.04em; }
