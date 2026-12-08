@@ -29,7 +29,8 @@
     sections.forEach((s) => { if (s.offsetTop <= y) current = s; });
     links.forEach((l) => l.classList.toggle("is-active", l.getAttribute("href") === "#" + current.id));
   };
-  window.addEventListener("scroll", setActive, { passive: true });
+  let navTick = 0; // measure at most once per frame
+  window.addEventListener("scroll", () => { if (!navTick) navTick = requestAnimationFrame(() => { navTick = 0; setActive(); }); }, { passive: true });
   setActive();
 
   // Hero side panels (orange flower panels and black tagline panels):
@@ -52,4 +53,14 @@
       side.classList.remove("is-on");
     });
   });
+})();
+
+// Pause the animated project thumbnails while they are off screen.
+(function () {
+  const thumbs = document.querySelectorAll(".project__thumb");
+  if (!thumbs.length || !("IntersectionObserver" in window)) return;
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => e.target.classList.toggle("is-paused", !e.isIntersecting));
+  }, { rootMargin: "100px 0px" });
+  thumbs.forEach((t) => io.observe(t));
 })();
