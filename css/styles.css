@@ -43,9 +43,12 @@ html, body, * {
 a, a *, button, button *, [role="button"], label, summary {
   cursor: url("../assets/cursor-circle.svg?v=23") 10 10, pointer;
 }
-/* Over a project card the cursor itself becomes an orange "VIEW" pill ("40 14" = its centre) */
+/* Over a project card the cursor itself becomes an orange "VIEW" pill ("45 18" = its centre) */
 .project, .project * {
-  cursor: url("../assets/cursor-view.svg?v=8") 40 14, pointer;
+  cursor: url("../assets/cursor-view.svg?v=17") 45 18, pointer;
+  /* crisp pre-rendered PNGs: no resampling rim on scaled (125%/150%) Windows displays */
+  cursor: -webkit-image-set(url("../assets/cursor-view@1x.png?v=1") 1x, url("../assets/cursor-view@2x.png?v=1") 2x) 45 18, pointer;
+  cursor: image-set(url("../assets/cursor-view@1x.png?v=1") 1x, url("../assets/cursor-view@2x.png?v=1") 2x) 45 18, pointer;
 }
 
 body {
@@ -340,7 +343,7 @@ ul { list-style: none; }
   transition: transform 0.4s var(--ease);
 }
 .project:hover {
-  transform: translateY(-4px); /* lifts slightly; stays white with a light-grey border */
+  transform: translateY(-4px); /* lifts slightly */
 }
 .project__link {
   display: flex;
@@ -354,7 +357,7 @@ ul { list-style: none; }
   width: min(494px, 52%);
   aspect-ratio: 494 / 375;
   border: 0.85px solid var(--thumb-border);
-  border-radius: 6.8px;
+  border-radius: 8px;
   background: #fafafa center / cover no-repeat;
   position: relative;
 }
@@ -563,6 +566,8 @@ ul { list-style: none; }
 }
 .project__title { font: 400 15.5px/1.2 var(--sans-alt); letter-spacing: -0.02em; }
 .project__desc { margin-top: 3px; font-size: 15.5px; color: rgba(0, 0, 0, 0.57); }
+.project__nda { margin-top: 4px; display: flex; align-items: center; gap: 6px; font-size: 14px; color: rgba(0, 0, 0, 0.57); }
+.project__nda svg { flex: none; }
 .project__type { display: flex; flex-wrap: wrap; gap: 8px; }
 .project__type span { padding: 5px 9px 4px; border-radius: 1px; background: #262626; color: #fff; font: 500 11.5px/1.2 "Geist Mono", ui-monospace, monospace; text-transform: uppercase; letter-spacing: -0.01em; }
 
@@ -610,7 +615,7 @@ ul { list-style: none; }
   gap: 4px;
   margin-bottom: 14px;
   padding-bottom: 10px;
-  border-bottom: 0.77px solid var(--line-soft);
+  border-bottom: 1px solid var(--line-soft);
   font: 400 18.6px/1.2 var(--sans);
 }
 .about__text p {
@@ -681,11 +686,11 @@ ul { list-style: none; }
 .toolkit__icons img { transition: transform 0.35s var(--ease); }
 .toolkit__icons img:hover { transform: translateY(-3px) rotate(-6deg); }
 .whimsy {
-  font: italic 400 20px/1.15 var(--serif);
+  font: italic 400 17px/1.15 var(--sans);
   color: var(--body);
   white-space: nowrap;
 }
-.whimsy span { font: italic 300 28px/1 "Newsreader", serif; }
+.whimsy__ico { display: inline-block; vertical-align: -2px; margin-left: 2px; }
 
 .motto {
   padding: 100px 16px 30px;
