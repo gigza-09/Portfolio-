@@ -566,8 +566,8 @@ ul { list-style: none; }
 }
 .project__title { font: 400 15.5px/1.2 var(--sans-alt); letter-spacing: -0.02em; }
 .project__desc { margin-top: 3px; font-size: 15.5px; color: rgba(0, 0, 0, 0.57); }
-.project__nda { margin-top: 4px; display: flex; align-items: center; gap: 6px; font-size: 14px; color: rgba(0, 0, 0, 0.57); }
-.project__nda svg { flex: none; }
+.project__nda { white-space: nowrap; }
+.project__nda svg { display: inline-block; vertical-align: -1px; margin-right: 4px; }
 .project__type { display: flex; flex-wrap: wrap; gap: 8px; }
 .project__type span { padding: 5px 9px 4px; border-radius: 1px; background: #262626; color: #fff; font: 500 11.5px/1.2 "Geist Mono", ui-monospace, monospace; text-transform: uppercase; letter-spacing: -0.01em; }
 
