@@ -613,10 +613,11 @@ ul { list-style: none; }
   display: flex;
   align-items: center;
   gap: 4px;
-  margin-bottom: 14px;
-  padding-bottom: 10px;
-  border-bottom: 1px solid var(--line-soft);
-  font: 400 18.6px/1.2 var(--sans);
+  margin-bottom: 7px;
+  padding-top: 14px;
+  padding-bottom: 0;
+  font: 500 18.6px/1.2 var(--sans);
+  color: #3a3a3a;
 }
 .about__text p {
   max-width: none; /* lines break exactly where the <br>s are */
@@ -625,31 +626,33 @@ ul { list-style: none; }
   line-height: 1.3;
   color: var(--body);
 }
-/* Photo collage, matching the Framer original (740 x 1024):
-   two equal photos on top, a full-width group photo, then a narrow + wide pair */
+/* Photo collage: three rows of two (wide library + narrow bridge, hill + stage, narrow church + wide laptop) */
 .about__photos {
   margin-top: 30px;
   display: grid;
-  aspect-ratio: 740 / 1024;
-  grid-template-columns: repeat(12, 1fr);
-  grid-template-rows: 308fr 355fr 314fr;
-  gap: 13px;
+  aspect-ratio: 740 / 975;
+  grid-template-columns: repeat(24, 1fr);
+  grid-template-rows: 222fr 213fr 226fr;
+  gap: 10px;
 }
 .about__photos img {
   width: 100%;
   height: 100%;
   min-height: 0;
   object-fit: cover;
-  border-radius: 9px;
+  border-radius: 12px;
+  border: 1px solid rgba(0, 0, 0, 0.07);
+  box-sizing: border-box;
 }
-.about__photos .ph-library { grid-column: 1 / 7; }
-.about__photos .ph-hill    { grid-column: 7 / 13; object-position: center 65%; }
-.about__photos .ph-group   { grid-column: 1 / 13; object-position: center 88%; }
-.about__photos .ph-sky     { grid-column: 1 / 6; object-position: center 60%; }
-.about__photos .ph-laptop  { grid-column: 6 / 13; }
+.about__photos .ph-library { grid-column: 1 / 16; }
+.about__photos .ph-bridge  { grid-column: 16 / 25; object-position: center 40%; }
+.about__photos .ph-hill    { grid-column: 1 / 13; object-position: center 72%; }
+.about__photos .ph-stage   { grid-column: 13 / 25; object-position: 62% center; }
+.about__photos .ph-church  { grid-column: 1 / 11; object-position: center 45%; }
+.about__photos .ph-laptop  { grid-column: 11 / 25; object-position: center 60%; }
 
-.experience { margin-top: 30px; }
-.experience .label { padding-left: 0; margin-bottom: 20px; } /* lines up with the About paragraphs */
+.experience { margin-top: 36px; }
+.experience .label { padding-left: 0; color: var(--ink); margin-top: 30px; margin-bottom: 0; } /* lines up with the About paragraphs */
 .experience__list { border-bottom: 0.77px solid var(--line-soft); }
 .exp {
   display: grid;

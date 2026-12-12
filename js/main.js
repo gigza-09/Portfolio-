@@ -25,9 +25,9 @@
   const setActive = () => {
     if (!sections.length) return; // e.g. case study pages, whose nav links point back to index.html
     const y = window.scrollY + window.innerHeight * 0.35;
-    let current = sections[0];
+    let current = null; // nothing underlined while still in the hero
     sections.forEach((s) => { if (s.offsetTop <= y) current = s; });
-    links.forEach((l) => l.classList.toggle("is-active", l.getAttribute("href") === "#" + current.id));
+    links.forEach((l) => l.classList.toggle("is-active", l.getAttribute("href") === (current && "#" + current.id)));
   };
   let navTick = 0; // measure at most once per frame
   window.addEventListener("scroll", () => { if (!navTick) navTick = requestAnimationFrame(() => { navTick = 0; setActive(); }); }, { passive: true });
