@@ -12,7 +12,7 @@
   --muted: #979797;
   --line: #e0e0e0;
   --line-soft: rgba(197, 197, 197, 0.63);
-  --card-border: #c7c7c7;
+  --card-border: #e0e0e0; /* same as the hero frame lines */
   --thumb-border: #d9d9d9;
   --lavender: rgba(208, 181, 255, 0.45);
   --bg: #ffffff;
@@ -344,6 +344,7 @@ ul { list-style: none; }
 }
 .project:hover {
   transform: translateY(-4px); /* lifts slightly */
+  border-color: #c7c7c7; /* outline darkens a touch on hover */
 }
 .project__link {
   display: flex;
