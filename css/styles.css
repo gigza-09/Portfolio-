@@ -710,7 +710,7 @@ ul { list-style: none; }
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, #f9f5ff 50%, #f1e8ff 100%);
+  background: linear-gradient(120deg, rgba(255, 233, 220, 0.55) 0%, rgba(255, 228, 240, 0.25) 45%, rgba(255, 255, 255, 0) 75%), linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, #f9f5ff 50%, #f1e8ff 100%); /* lilac + a hint of peach */
   opacity: 0;
   transition: opacity 0.4s var(--ease);
 }
@@ -889,3 +889,119 @@ ul { list-style: none; }
 /* Scroll performance: thumbnails only animate while on screen, and their repaints stay inside the card */
 .project__thumb { contain: layout paint; }
 .project__thumb.is-paused, .project__thumb.is-paused * { animation-play-state: paused !important; }
+
+/* Hero band: experience logos + two-line blurb (replaces the tagline) */
+.band-cred { display: flex; align-items: center; justify-content: center; gap: 40px; }
+.band-cred__logos { display: flex; align-items: center; gap: 26px; }
+.band-cred__logos > img { width: 44px; height: 44px; object-fit: contain; }
+.band-cred__orrgn { border-radius: 5px; }
+.band-cred__encora { position: relative; width: 44px; height: 44px; overflow: hidden; }
+.band-cred__encora img { position: absolute; width: 62px; max-width: none; left: -9px; top: -2.5px; }
+.band-cred__text { margin: 0; font: 400 16px/1.4 var(--sans); color: #1a1a1a; text-align: left; }
+@media (max-width: 640px) {
+  .band-cred { flex-direction: column; gap: 16px; }
+  .band-cred__text { text-align: center; font-size: 14px; }
+}
+/* scaled down to sit with 16px text */
+.band-cred { gap: 32px; }
+.band-cred__logos { gap: 20px; }
+.band-cred__logos > img, .band-cred__encora { width: 36px; height: 36px; }
+.band-cred__encora img { width: 51px; left: -7.5px; top: -2px; }
+.band-cred__orrgn { border-radius: 4px; }
+.band-cred__text { font-size: 16px; line-height: 1.35; }
+/* stacked: logos with dividers on top, blurb below, left-aligned */
+.band-cred { flex-direction: column; align-items: flex-start; gap: 16px; width: fit-content; margin-inline: auto; }
+.band-cred__logos { gap: 24px; }
+.band-cred__logos > img, .band-cred__encora { width: 46px; height: 46px; }
+.band-cred__encora img { width: 65px; left: -9.5px; top: -2.5px; }
+.band-cred__orrgn { border-radius: 5px; }
+.band-cred__div { width: 1px; height: 40px; background: #e0e0e0; }
+.band-cred__text { text-align: left; }
+@media (max-width: 640px) { .band-cred__text { text-align: left; } }
+/* logo row: smaller, centred over the text */
+.band-cred__logos { align-self: center; gap: 22px; }
+.band-cred__logos > img, .band-cred__encora { width: 34px; height: 34px; }
+.band-cred__encora img { width: 48px; left: -7px; top: -2px; }
+.band-cred__orrgn { border-radius: 4px; }
+.band-cred__div { height: 28px; }
+.band-motto { margin: 0 0 18px; text-align: center; }
+/* blurb in the old tagline type: line 1 like the tagline, line 2 like the meta line */
+.band-cred__text span { display: block; }
+.band-cred__l1 { font: 500 15.5px/1.3 var(--sans); color: var(--ink); }
+.band-cred__l1 strong { font-weight: 700; font-style: italic; }
+.band-cred__l2 { margin-top: 4px; font: 400 14.7px/1.31 var(--sans); color: #1a1a1a; }
+.band-cred__logos > img, .band-cred__encora { width: 30px; height: 30px; }
+.band-cred__encora img { width: 42px; left: -6px; top: -1.7px; }
+.band-cred__orrgn { border-radius: 3.5px; }
+.band-cred__div { height: 24px; }
+.band-cred__logos { gap: 20px; }
+.band-cred__l1 { font-size: 14.7px; }
+.band-cred__logos { position: relative; top: -2px; left: 3px; }
+.hero__art { left: -6px; } /* whole name + portrait lockup nudged left */
+.band-cred { align-items: center; } .band-cred__text { text-align: center; }
+.band-cred { position: relative; top: 6px; left: 3px; }
+/* My Process icons grow a little when their box is hovered */
+.senses__ico { transition: filter 0.3s var(--ease), transform 0.35s var(--ease); }
+.senses__item:hover .senses__ico { transform: scale(1.35); }
+@media (prefers-reduced-motion: reduce) { .senses__item:hover .senses__ico { transform: none; } }
+.band-cred__l2 { margin-top: 2px; }
+.band-cred__logos { order: 2; top: 1px; } /* logos sit under the text */
+.band-cred__text { position: relative; top: 5px; }
+.band-cred__logos { left: 6px; }
+.band-cred__logos > img[alt="IIT Bombay"] { width: 36px; height: 36px; } /* emblem reads small, so a touch bigger */
+.band-cred__l2 { color: #555; }
+/* "Hi!" pops up beside the portrait while it's hovered */
+.hero__hi {
+  left: 34.4%; top: 10.5%;
+  font: italic 400 3.4cqw/1 var(--serif);
+  color: var(--ink);
+  opacity: 0; transform: translateY(6px) rotate(-8deg) scale(0.8);
+  transition: opacity 0.25s var(--ease), transform 0.4s cubic-bezier(.34, 1.56, .64, 1);
+  pointer-events: none;
+}
+.hero__portrait:hover ~ .hero__hi { opacity: 1; transform: rotate(-8deg); }
+.hero__hi { color: #9a72ee; } /* the star lilac, deepened enough to read on white */
+/* handwritten "Hi!" (Caveat, self-hosted) */
+@font-face { font-family: "Caveat"; src: url("../assets/fonts/caveat-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+.hero__hi { font: 600 4.4cqw/1 "Caveat", cursive; }
+.hero__hi { font: 600 3.2cqw/1 "Figtree", var(--sans); }
+.hero__hi { font: 400 3.8cqw/1 "Patrick Hand", cursive; }
+.hero__hi { font: 500 3.3cqw/1 "Playpen Sans", cursive; }
+.hero__hi { font: 500 3.1cqw/1 var(--sans); }
+/* Hi! on the right of the portrait, Instrument Serif italic */
+.hero__hi { left: 70%; top: 26%; font: italic 400 4cqw/1 var(--serif); transform: translateY(6px) rotate(8deg) scale(0.8); }
+.hero__portrait:hover ~ .hero__hi { transform: rotate(8deg); }
+.hero__hi { left: 65%; top: 2%; font-size: 3.4cqw; } /* just above the star */
+/* Hover the star: a chat-style "Hi there" message pops out beside it */
+.hero__star-hit { left: 61.6%; top: 13%; width: 6%; height: 19%; border-radius: 50%; z-index: 2; }
+.hero__msg {
+  left: 68.5%; top: 2%; z-index: 2;
+  padding: 0.75cqw 1.3cqw;
+  background: #fff; color: var(--ink);
+  border: 1px solid #e4e4e4;
+  border-radius: 1.6cqw 1.6cqw 1.6cqw 0.35cqw;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, .08);
+  font: 500 max(12px, 1.65cqw)/1 var(--sans);
+  white-space: nowrap;
+  opacity: 0; transform: translate(-6px, 6px) scale(0.85); transform-origin: 0 100%;
+  transition: opacity 0.2s var(--ease), transform 0.35s cubic-bezier(.34, 1.56, .64, 1);
+  pointer-events: none;
+}
+.hero__star-hit:hover + .hero__msg { opacity: 1; transform: none; }
+.hero__portrait:hover ~ .hero__msg { opacity: 1; transform: none; } /* also shows when hovering the portrait */
+.hero__msg { left: 66.8%; top: 4.5%; padding: 0.9cqw 1.55cqw; font-size: max(13px, 1.95cqw); border-radius: 1.9cqw 1.9cqw 1.9cqw 0.4cqw; }
+.hero__portrait { filter: drop-shadow(0 2px 5px rgba(0, 0, 0, 0.07)); } /* barely-there lift */
+.hero__msg { box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04); }
+.band-cred__logos { gap: 24px; }
+.scroll-pill { left: 3px; } /* centred under the band text */
+/* Whimsy sparkle twinkles: big star pulses + turns, the little crosses blink in turn */
+.whimsy__ico { overflow: visible; }
+.whimsy__ico .tw { transform-box: fill-box; transform-origin: center; }
+.whimsy__ico .tw--big { animation: tw-big 2.4s ease-in-out infinite; }
+.whimsy__ico .tw--a { animation: tw-blink 2.4s ease-in-out infinite; }
+.whimsy__ico .tw--b { animation: tw-blink 2.4s ease-in-out 1.2s infinite; }
+@keyframes tw-big { 0%, 100% { transform: scale(1) rotate(0deg); } 50% { transform: scale(1.18) rotate(15deg); } }
+@keyframes tw-blink { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.15; transform: scale(0.5); } }
+@media (prefers-reduced-motion: reduce) { .whimsy__ico .tw { animation: none; } }
+.whimsy__ico { width: 22px; height: 22px; vertical-align: -4px; }
+.motto { position: relative; left: 4px; }
