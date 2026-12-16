@@ -4,7 +4,7 @@
 </g>
 <path d="M59 172.5L72.5 201.5L97 243V258.5L93 290L117.5 304L155.5 309L178 293L181.5 264.5L199.5 235L212 211.5L220 191.5V184L231.5 168.5V147.5L234 140.5L222.5 138.5L220 114L205 80L181.5 56.5L157.5 45.5L139 41.5H123.5L110 36C110 36 94.9979 31.9121 87 36C81.5905 38.7648 79.2056 42.1159 75 46.5C72.2265 49.3912 71.1525 50.9973 68.5 54C65.0578 57.8966 61.1704 63.5 61 65C60.8296 66.5 61.8125 68 62 69.5C62.4366 72.9929 61.5 80 61.5 80C60 82.3333 56 88.5 52 94.5C48 100.5 51.6667 102.333 54 102.5L52 112.5L50 131.5L54 147.5L59 172.5Z" fill="white"/>
 <rect x="9" y="21" width="248" height="317" fill="url(#pattern0_645_922)"/>
-<style>.star{transform-box:view-box;transform-origin:259.5px 81px;animation:breathe 1.7s ease-in-out infinite}@keyframes breathe{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.06);opacity:1}}@media (prefers-reduced-motion:reduce){.star{animation:none}}</style>
+<style>.star{transform-box:view-box;transform-origin:259.5px 81px;animation:none}@keyframes breathe{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.06);opacity:1}}@media (prefers-reduced-motion:reduce){.star{animation:none}}</style>
 <g class="star">
 <use xlink:href="#stroke0_645_922" fill="#D1B6FF"/>
 <mask id="stroke1_645_922" maskUnits="userSpaceOnUse" x="225" y="45" width="69" height="67" fill="black">
