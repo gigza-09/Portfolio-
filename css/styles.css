@@ -948,7 +948,7 @@ ul { list-style: none; }
 .band-cred__logos { order: 2; top: 1px; } /* logos sit under the text */
 .band-cred__text { position: relative; top: 5px; }
 .band-cred__logos { left: 6px; }
-.band-cred__logos > img[alt="IIT Bombay"] { width: 36px; height: 36px; } /* emblem reads small, so a touch bigger */
+.band-cred__logos > img[alt="IIT Bombay"] { width: 35px; height: 35px; } /* emblem reads small, so a touch bigger */
 .band-cred__l2 { color: #555; }
 /* "Hi!" pops up beside the portrait while it's hovered */
 .hero__hi {
