@@ -1048,3 +1048,42 @@ ul { list-style: none; }
 .senses__ico[src*="sensitizing"] { animation: ico-half 6s cubic-bezier(.6, 0, .4, 1) infinite; }
 .senses__item:hover .senses__ico[src*="sensitizing"] { animation: ico-half 6s cubic-bezier(.6, 0, .4, 1) infinite; transform: scale(1.35); }
 @keyframes ico-half { 0%, 20% { rotate: 0deg; } 50%, 70% { rotate: 180deg; } 100% { rotate: 360deg; } }
+/* Band logos: a small staggered bounce, then rest */
+.band-cred__logos > img, .band-cred__encora { animation: logo-bounce 3.2s ease-in-out infinite; }
+.band-cred__orrgn { animation-delay: 0.15s; }
+.band-cred__encora { animation-delay: 0.3s; }
+@keyframes logo-bounce {
+  0%, 30%, 100% { translate: 0 0; }
+  10% { translate: 0 -5px; }
+  18% { translate: 0 0; }
+  24% { translate: 0 -2px; }
+}
+@media (prefers-reduced-motion: reduce) { .band-cred__logos > img, .band-cred__encora { animation: none; } }
+/* softer: lower hop, smoother single bounce */
+.band-cred__logos > img, .band-cred__encora { animation: logo-bounce-soft 3.6s cubic-bezier(.45, 0, .55, 1) infinite; }
+.band-cred__orrgn { animation-delay: 0.2s; }
+.band-cred__encora { animation-delay: 0.4s; }
+@keyframes logo-bounce-soft { 0%, 36%, 100% { translate: 0 0; } 14% { translate: 0 -3px; } 26% { translate: 0 0.5px; } }
+/* all three bounce together, soft and slow */
+.band-cred__logos > img, .band-cred__encora { animation: logo-float 3s ease-in-out infinite; animation-delay: 0s; }
+@keyframes logo-float { 0%, 100% { translate: 0 0; } 50% { translate: 0 -1.5px; } }
+/* move the whole row as one so the three can never drift out of step */
+.band-cred__logos > img, .band-cred__encora { animation: none; }
+.band-cred__logos { animation: logo-float 3s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .band-cred__logos { animation: none; } }
+/* Logos wrapped for name tooltips on hover */
+.band-logo { position: relative; display: inline-flex; }
+.band-logo > img { width: 30px; height: 30px; object-fit: contain; }
+.band-logo > .band-logo__iit { width: 35px; height: 35px; }
+.band-logo::after {
+  content: attr(data-name);
+  position: absolute; left: 50%; bottom: calc(100% + 8px);
+  padding: 5px 9px;
+  background: #111; color: #fff;
+  font: 500 12px/1 var(--sans);
+  white-space: nowrap; border-radius: 6px;
+  opacity: 0; transform: translate(-50%, 4px);
+  transition: opacity 0.18s var(--ease), transform 0.18s var(--ease);
+  pointer-events: none;
+}
+.band-logo:hover::after { opacity: 1; transform: translate(-50%, 0); }
